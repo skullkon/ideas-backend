@@ -91,7 +91,7 @@ def main(raw_path=ROOT / "data" / "r5_raw.json"):
         tot += 1
         wins += f > k
     print(f"\nЛучший Ф-вариант обгоняет контроль по сек/показ в {wins}/{tot} темах")
-    (ROOT / "data" / "r5_summary.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+    Path(str(raw_path).replace("_raw", "_summary")).write_text(json.dumps(out, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":
