@@ -1,0 +1,6932 @@
+{
+ "codebook": {
+  "R500": {
+   "topic": "cats",
+   "struct": "S1_ответ_сразу"
+  },
+  "R531": {
+   "topic": "cats",
+   "struct": "S2_ложный_ответ"
+  },
+  "R562": {
+   "topic": "cats",
+   "struct": "S4_ответ_в_конце"
+  },
+  "R504": {
+   "topic": "cats",
+   "struct": "S0_лекция"
+  },
+  "R535": {
+   "topic": "tickle",
+   "struct": "S1_ответ_сразу"
+  },
+  "R566": {
+   "topic": "tickle",
+   "struct": "S2_ложный_ответ"
+  },
+  "R508": {
+   "topic": "tickle",
+   "struct": "S4_ответ_в_конце"
+  },
+  "R539": {
+   "topic": "tickle",
+   "struct": "S0_лекция"
+  },
+  "R570": {
+   "topic": "choco",
+   "struct": "S1_ответ_сразу"
+  },
+  "R512": {
+   "topic": "choco",
+   "struct": "S2_ложный_ответ"
+  },
+  "R543": {
+   "topic": "choco",
+   "struct": "S4_ответ_в_конце"
+  },
+  "R574": {
+   "topic": "choco",
+   "struct": "S0_лекция"
+  }
+ },
+ "viewers": [
+  {
+   "id": "X01",
+   "name": "Артём",
+   "gender": "м",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "лёжа перед сном",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "игры и мемы",
+    "спорт"
+   ]
+  },
+  {
+   "id": "X02",
+   "name": "Даша",
+   "gender": "ж",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "в метро/автобусе",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "путешествия",
+    "игры и мемы"
+   ]
+  },
+  {
+   "id": "X03",
+   "name": "Игорь",
+   "gender": "м",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "на перемене/в перерыве",
+   "fatigue": "средне",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "животные",
+    "путешествия"
+   ]
+  },
+  {
+   "id": "X04",
+   "name": "Катя",
+   "gender": "ж",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "в очереди",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "деньги и работа",
+    "животные"
+   ]
+  },
+  {
+   "id": "X05",
+   "name": "Егор",
+   "gender": "м",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "вечером на диване",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "техника и авто",
+    "деньги и работа"
+   ]
+  },
+  {
+   "id": "X06",
+   "name": "Соня",
+   "gender": "ж",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "в обед",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "кино и сериалы",
+    "техника и авто"
+   ]
+  },
+  {
+   "id": "X07",
+   "name": "Олег",
+   "gender": "м",
+   "age": "21 год",
+   "job": "студент",
+   "context": "лёжа перед сном",
+   "fatigue": "средне",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "красота и здоровье",
+    "кино и сериалы"
+   ]
+  },
+  {
+   "id": "X08",
+   "name": "Настя",
+   "gender": "ж",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "в метро/автобусе",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "отношения и психология",
+    "красота и здоровье"
+   ]
+  },
+  {
+   "id": "X09",
+   "name": "Даня",
+   "gender": "м",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "на перемене/в перерыве",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "история и наука",
+    "отношения и психология"
+   ]
+  },
+  {
+   "id": "X10",
+   "name": "Света",
+   "gender": "ж",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "в очереди",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "еда и быт",
+    "история и наука"
+   ]
+  },
+  {
+   "id": "X11",
+   "name": "Паша",
+   "gender": "м",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "вечером на диване",
+   "fatigue": "средне",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "музыка",
+    "еда и быт"
+   ]
+  },
+  {
+   "id": "X12",
+   "name": "Марина",
+   "gender": "ж",
+   "age": "21 год",
+   "job": "студент",
+   "context": "в обед",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "спорт",
+    "музыка"
+   ]
+  },
+  {
+   "id": "X13",
+   "name": "Влад",
+   "gender": "м",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "лёжа перед сном",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "игры и мемы",
+    "спорт"
+   ]
+  },
+  {
+   "id": "X14",
+   "name": "Юля",
+   "gender": "ж",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "в метро/автобусе",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "путешествия",
+    "игры и мемы"
+   ]
+  },
+  {
+   "id": "X15",
+   "name": "Кирилл",
+   "gender": "м",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "на перемене/в перерыве",
+   "fatigue": "средне",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "животные",
+    "путешествия"
+   ]
+  },
+  {
+   "id": "X16",
+   "name": "Оля",
+   "gender": "ж",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "в очереди",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "деньги и работа",
+    "животные"
+   ]
+  },
+  {
+   "id": "X17",
+   "name": "Рома",
+   "gender": "м",
+   "age": "21 год",
+   "job": "студент",
+   "context": "вечером на диване",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "техника и авто",
+    "деньги и работа"
+   ]
+  },
+  {
+   "id": "X18",
+   "name": "Лиза",
+   "gender": "ж",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "в обед",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "кино и сериалы",
+    "техника и авто"
+   ]
+  },
+  {
+   "id": "X19",
+   "name": "Миша",
+   "gender": "м",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "лёжа перед сном",
+   "fatigue": "средне",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "красота и здоровье",
+    "кино и сериалы"
+   ]
+  },
+  {
+   "id": "X20",
+   "name": "Аня",
+   "gender": "ж",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "в метро/автобусе",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "отношения и психология",
+    "красота и здоровье"
+   ]
+  },
+  {
+   "id": "X21",
+   "name": "Сергей",
+   "gender": "м",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "на перемене/в перерыве",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "история и наука",
+    "отношения и психология"
+   ]
+  },
+  {
+   "id": "X22",
+   "name": "Вика",
+   "gender": "ж",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "в очереди",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "еда и быт",
+    "история и наука"
+   ]
+  },
+  {
+   "id": "X23",
+   "name": "Артём",
+   "gender": "м",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "вечером на диване",
+   "fatigue": "средне",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "музыка",
+    "еда и быт"
+   ]
+  },
+  {
+   "id": "X24",
+   "name": "Даша",
+   "gender": "ж",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "в обед",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "спорт",
+    "музыка"
+   ]
+  },
+  {
+   "id": "X25",
+   "name": "Игорь",
+   "gender": "м",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "лёжа перед сном",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "игры и мемы",
+    "спорт"
+   ]
+  },
+  {
+   "id": "X26",
+   "name": "Катя",
+   "gender": "ж",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "в метро/автобусе",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "путешествия",
+    "игры и мемы"
+   ]
+  },
+  {
+   "id": "X27",
+   "name": "Егор",
+   "gender": "м",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "на перемене/в перерыве",
+   "fatigue": "средне",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "животные",
+    "путешествия"
+   ]
+  },
+  {
+   "id": "X28",
+   "name": "Соня",
+   "gender": "ж",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "в очереди",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "деньги и работа",
+    "животные"
+   ]
+  },
+  {
+   "id": "X29",
+   "name": "Олег",
+   "gender": "м",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "вечером на диване",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "техника и авто",
+    "деньги и работа"
+   ]
+  },
+  {
+   "id": "X30",
+   "name": "Настя",
+   "gender": "ж",
+   "age": "21 год",
+   "job": "студент",
+   "context": "в обед",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "кино и сериалы",
+    "техника и авто"
+   ]
+  },
+  {
+   "id": "X31",
+   "name": "Даня",
+   "gender": "м",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "лёжа перед сном",
+   "fatigue": "средне",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "красота и здоровье",
+    "кино и сериалы"
+   ]
+  },
+  {
+   "id": "X32",
+   "name": "Света",
+   "gender": "ж",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "в метро/автобусе",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "отношения и психология",
+    "красота и здоровье"
+   ]
+  },
+  {
+   "id": "X33",
+   "name": "Паша",
+   "gender": "м",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "на перемене/в перерыве",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "история и наука",
+    "отношения и психология"
+   ]
+  },
+  {
+   "id": "X34",
+   "name": "Марина",
+   "gender": "ж",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "в очереди",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "еда и быт",
+    "история и наука"
+   ]
+  },
+  {
+   "id": "X35",
+   "name": "Влад",
+   "gender": "м",
+   "age": "21 год",
+   "job": "студент",
+   "context": "вечером на диване",
+   "fatigue": "средне",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "музыка",
+    "еда и быт"
+   ]
+  },
+  {
+   "id": "X36",
+   "name": "Юля",
+   "gender": "ж",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "в обед",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "спорт",
+    "музыка"
+   ]
+  },
+  {
+   "id": "X37",
+   "name": "Кирилл",
+   "gender": "м",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "лёжа перед сном",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "игры и мемы",
+    "спорт"
+   ]
+  },
+  {
+   "id": "X38",
+   "name": "Оля",
+   "gender": "ж",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "в метро/автобусе",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "путешествия",
+    "игры и мемы"
+   ]
+  },
+  {
+   "id": "X39",
+   "name": "Рома",
+   "gender": "м",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "на перемене/в перерыве",
+   "fatigue": "средне",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "животные",
+    "путешествия"
+   ]
+  },
+  {
+   "id": "X40",
+   "name": "Лиза",
+   "gender": "ж",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "в очереди",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "деньги и работа",
+    "животные"
+   ]
+  }
+ ],
+ "results": [
+  {
+   "group": 0,
+   "model": "haiku",
+   "r": {
+    "views": [
+     {
+      "viewer_id": "X01",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "ладно, коты, посмотрю дальше"
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "кошки-охотники, это уже слышал"
+       },
+       {
+        "i": 4,
+        "boredom": 7,
+        "stay": false,
+        "thought": "опять учёные что-то проверили, скучно"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X01",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "ну, подразнили, посмотрю что дальше"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "робот, это любопытно, пойдём дальше"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "не щекотно, ну ладно, ещё"
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "задержка, интрига, ок"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "смеётся, что там дальше"
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "так что изменилось? интересно"
+       },
+       {
+        "i": 8,
+        "boredom": 6,
+        "stay": true,
+        "thought": "мозжечок, опять мозг и термины"
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "шкала растёт, тянет досмотреть"
+       },
+       {
+        "i": 10,
+        "boredom": 6,
+        "stay": false,
+        "thought": "ну понятно, мозг всё гасит, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X01",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "ого, а человек съест и ничего"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "тёмный опаснее, ладно, интересно"
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "сердце собаки, жёстко"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "рвота, судороги, ну дальше"
+       },
+       {
+        "i": 6,
+        "boredom": 6,
+        "stay": true,
+        "thought": "одной плитки хватит, понятно"
+       },
+       {
+        "i": 7,
+        "boredom": 7,
+        "stay": false,
+        "thought": "большой нужно больше, очевидно, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X09",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "ответ простой, ладно, коты"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "кошка-охотник, это неожиданно"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "приют, эксперимент, ладно"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "коробки, спокойнее, ну ок"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "картон греет, забавно"
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "тридцать градусов, котам теплее"
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "квадрат из скотча, смешно"
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "лапы в квадрате, ладно"
+       },
+       {
+        "i": 10,
+        "boredom": 7,
+        "stay": false,
+        "thought": "опять учёные проверяли, однообразно, хватит"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X09",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "интересно, тело не чувствует себя"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "учёные робота сделали, интересно"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "не щекотно, странно"
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "задержка, интрига, продолжаю"
+       },
+       {
+        "i": 6,
+        "boredom": 1,
+        "stay": true,
+        "thought": "смеётся, те же руки"
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "что изменилось? хочу узнать"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "мозжечок, ну ок, понятно"
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "предсказание ломается, логично"
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "мозг фильтрует, понятно, дальше"
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "крысы смеются, забавно"
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "попробую же, интересно"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X09",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "ну да, дозы, важно знать"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "тёмный опаснее, интересно"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "сердце колотится, серьёзно"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "рвота, судороги, жёстко"
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "маленькой собаке, ясно"
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": true,
+        "thought": "большой нужно больше, логично"
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "кошки не чувствуют сладкого, интересно"
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "так почему? интрига"
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "теобромин, кофеин, ага"
+       },
+       {
+        "i": 11,
+        "boredom": 5,
+        "stay": true,
+        "thought": "вот почему держится долго"
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "не шутка, понятно"
+       }
+      ],
+      "finished": true,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X17",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "привык? нет, ну, любопытно"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "робот, технику люблю, посмотрю"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "не щекотно, ну ладно"
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "задержка, технически интересно"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "те же руки, тот же робот"
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "что изменилось? ладно, ещё"
+       },
+       {
+        "i": 8,
+        "boredom": 6,
+        "stay": false,
+        "thought": "мозжечок, терминов много, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X17",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "ну, съесть и ничего, интересно"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "тёмный опаснее, ок"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "сердце колотится, понятно"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "рвота, судороги, дальше?"
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "маленькой одной плитки, ладно"
+       },
+       {
+        "i": 7,
+        "boredom": 7,
+        "stay": false,
+        "thought": "очевидно, большой больше, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X17",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "ответ простой, коробки, мило"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "кошка охотник, норм"
+       },
+       {
+        "i": 4,
+        "boredom": 6,
+        "stay": false,
+        "thought": "опять учёные что-то проверили, скучно"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X25",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "ладно, коты, ну посмотрю"
+       },
+       {
+        "i": 3,
+        "boredom": 6,
+        "stay": true,
+        "thought": "кошка-охотник, сто раз слышал"
+       },
+       {
+        "i": 4,
+        "boredom": 7,
+        "stay": false,
+        "thought": "опять приют и учёные, пролистал"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X25",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "подразнили, ну ок"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "роботы интереснее, продолжаю"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "не щекотно, ладно"
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "задержка, интрига, ок"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "смеётся, что дальше"
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "ну, что изменилось?"
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "мозжечок, опять термины"
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "предсказание ломается, понятно"
+       },
+       {
+        "i": 10,
+        "boredom": 6,
+        "stay": false,
+        "thought": "ну очевидно, мозг всё гасит, дальше"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X25",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "ну, съешь и ничего, ладно"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "тёмный опаснее, ок"
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "сердце колотится, жёстко"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "рвота, судороги, дальше"
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "маленькой одной, ну да"
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": true,
+        "thought": "большой больше, очевидно"
+       },
+       {
+        "i": 8,
+        "boredom": 7,
+        "stay": false,
+        "thought": "кот и торт, опять факты, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X33",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "важно знать, если есть собака"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "тёмный опаснее, запомню"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "сердце собаки, серьёзно"
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "рвота, судороги, страшно"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "одной плитки хватит, надо запомнить"
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "большой больше, логично"
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "про кошек тоже полезно"
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "так почему? интересно"
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "теобромин, родственник кофеина"
+       },
+       {
+        "i": 11,
+        "boredom": 4,
+        "stay": true,
+        "thought": "вот почему опасно, держится долго"
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "не шутка, понятно"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X33",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "ответ простой, ладно"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "кошка охотник, неожиданно"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "приют, проверяли, ок"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "коробки, спокойнее, ну"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "картон греет, забавно"
+       },
+       {
+        "i": 7,
+        "boredom": 5,
+        "stay": true,
+        "thought": "тридцать градусов, котам уютно"
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "квадрат из скотча, смешно"
+       },
+       {
+        "i": 9,
+        "boredom": 6,
+        "stay": true,
+        "thought": "лапы в квадрате, ладно"
+       },
+       {
+        "i": 10,
+        "boredom": 7,
+        "stay": false,
+        "thought": "опять учёные, хватит"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X33",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "проверю себя, интересно"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "роботы, интересно"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "не щекотно, странно"
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "задержка, интрига"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "смеётся, те же руки"
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "что изменилось? хочу знать"
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "мозжечок, термины, но ладно"
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "предсказание ломается, логично"
+       },
+       {
+        "i": 10,
+        "boredom": 5,
+        "stay": true,
+        "thought": "одежда и язык, понятно"
+       },
+       {
+        "i": 11,
+        "boredom": 5,
+        "stay": true,
+        "thought": "крысы смеются, забавно"
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "попробую, интересно было"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     }
+    ]
+   }
+  },
+  {
+   "group": 1,
+   "model": "sonnet",
+   "r": {
+    "views": [
+     {
+      "viewer_id": "X02",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Хм, а почему не из любопытства?"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Приют, эксперимент, ладно, интересно."
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Что за разница, жду."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Самое странное? Ну давай."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ха, скотч, мой кот так делает."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ну и зачем?"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Засадный хищник, логично."
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Мило, кот спит."
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Картон греет, надо же."
+       },
+       {
+        "i": 11,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Сейчас закончит, досмотрю."
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ладно, надо попробовать с котом."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X02",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Правда, не выходит ни у кого."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Пятки, да, знаю."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Робот, ну посмотрим."
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Не щекотно, понятно, дальше."
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Задержка, интересно, что будет."
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ага, щекотно стало."
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Крысы смеются, забавно."
+       },
+       {
+        "i": 9,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Уходит в сторону, надоело, листаю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X02",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Токсикология? Нет, я устала."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X10",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про щекотку знаю, но досмотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Баян, но подача нормальная."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ага, робот Блейкмор, помню."
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Понятно, куда ведёт."
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Задержка, да, знаю."
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Всё понятно, ответ дали, свайп."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X10",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Лекция, не хочу, дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X10",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Коты и коробки, милота."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про приют не слышала."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Какая разница, интересно."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Обещает странное, жду."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Скотч, да, видела, мило."
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Зачем, объясни."
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Засадный хищник, знакомо."
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Стресс ниже, понятно."
+       },
+       {
+        "i": 10,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Картон греет, новое."
+       },
+       {
+        "i": 11,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Почти конец, дождусь."
+       },
+       {
+        "i": 12,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Поставлю коробку коту."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X18",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Почему, интересно."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Учёные опять, но ладно."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "И что там?"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Что странное-то?"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Смешно, сидит в квадрате."
+       },
+       {
+        "i": 7,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Ну скажи уже."
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Хищник, ну понятно."
+       },
+       {
+        "i": 9,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Затянуто, достаточно, листаю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X18",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Правда не выходит."
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Ну да."
+       },
+       {
+        "i": 4,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Учёные, роботы, мне неинтересно."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X18",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Скучные слайды, пролистываю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X26",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Как на уроке, нет."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X26",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Хм, а почему тогда?"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Приют, ну ладно."
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Что увидели?"
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Странное, жду."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Лол, кот в скотче."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Зачем им это?"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ааа, охотник, прикольно."
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Спит, мило."
+       },
+       {
+        "i": 10,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Тепловизор, круто."
+       },
+       {
+        "i": 11,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Скоро конец."
+       },
+       {
+        "i": 12,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Скину подруге с котом."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X26",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Попробую сама, не выходит."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Правда, ну ладно."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Робот, интересно."
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Не щекотно, и что."
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Задержка? Любопытно."
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Хаха, смеётся."
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Крысы смеются, ржу."
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Рукав, ладно."
+       },
+       {
+        "i": 10,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Ну почему?"
+       },
+       {
+        "i": 11,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Мозжечок, ну окей."
+       },
+       {
+        "i": 12,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Попробую ещё раз."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X34",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про коробку знаю, но смотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Исследование в приюте, помню."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Давай к сути."
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Типичное обещание, жду."
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Скотч мило, видела."
+       },
+       {
+        "i": 7,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Ага, сейчас про хищника."
+       },
+       {
+        "i": 8,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Баян, всё знаю, дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X34",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Знаю этот факт."
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Баян про щекотку."
+       },
+       {
+        "i": 4,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Робот Блейкмор, видела сто раз."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X34",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Токсикология, скука, свайп."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     }
+    ]
+   }
+  },
+  {
+   "group": 2,
+   "model": "haiku",
+   "r": {
+    "views": [
+     {
+      "viewer_id": "X03",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 6,
+        "stay": true,
+        "thought": "почему не выходит, ладно, послушаю"
+       },
+       {
+        "i": 3,
+        "boredom": 7,
+        "stay": false,
+        "thought": "мозжечок, опять схема, скучно"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X03",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "формула, теобромин, интересно"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "ну да, я же шоколад ем"
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "сутки в крови? ого, жесть"
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "сердце, судороги, страшно даже"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "тёмный опаснее, а молочный?"
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "значит маленькой собаке хватит одной"
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "а большой сколько? надо дальше"
+       },
+       {
+        "i": 9,
+        "boredom": 2,
+        "stay": true,
+        "thought": "а кошки? интрига"
+       },
+       {
+        "i": 10,
+        "boredom": 2,
+        "stay": true,
+        "thought": "кошки сладкое не чувствуют, неожиданно"
+       },
+       {
+        "i": 11,
+        "boredom": 2,
+        "stay": true,
+        "thought": "если у меня собака, что?"
+       },
+       {
+        "i": 12,
+        "boredom": 2,
+        "stay": true,
+        "thought": "понятно, одна плитка не шутка"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X03",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "коты в коробках, забавно"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "даже в пакете, ну смешно"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "приют и учёные, интересно стало"
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "три дня и разница, буду ждать"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "квадрат из скотча, ржу"
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "опять учёные, но смотреть ещё"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "тёплая коробка, логично вроде"
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "тридцать градусов, жарко им"
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "так почему? доскажи уже"
+       },
+       {
+        "i": 11,
+        "boredom": 4,
+        "stay": true,
+        "thought": "засадный хищник, ого, понятно"
+       },
+       {
+        "i": 12,
+        "boredom": 2,
+        "stay": true,
+        "thought": "ладно, проверю дома, коробка есть"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X11",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "коты в коробках, нормально"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "ну понятно, коробка и коробка"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "приют, учёные, немного интересно"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "три дня, ну посмотрю"
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "квадрат из скотча, забавно"
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": false,
+        "thought": "опять учёные, скучно, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X11",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 5,
+        "stay": true,
+        "thought": "нейрофизиология, ну давай"
+       },
+       {
+        "i": 3,
+        "boredom": 6,
+        "stay": true,
+        "thought": "мозжечок, терминов многовато"
+       },
+       {
+        "i": 4,
+        "boredom": 7,
+        "stay": false,
+        "thought": "эфферентная копия, уже не слежу"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X11",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "теобромин, интересно, что это"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "я тоже шоколад ем, ок"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "сутки в крови, серьёзно?"
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "сердце, судороги, жёстко"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "тёмный опаснее, удивило"
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "одна плитка собаке, понятно"
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "а большой сколько, интересно"
+       },
+       {
+        "i": 9,
+        "boredom": 2,
+        "stay": true,
+        "thought": "кошки тоже? ну"
+       },
+       {
+        "i": 10,
+        "boredom": 2,
+        "stay": true,
+        "thought": "сладкого не чувствуют, ого"
+       },
+       {
+        "i": 11,
+        "boredom": 2,
+        "stay": true,
+        "thought": "если собака, то что?"
+       },
+       {
+        "i": 12,
+        "boredom": 2,
+        "stay": true,
+        "thought": "ладно, одна плитка не шутка"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X19",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "теобромин, ну ладно"
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "ты расщепляешь, звучит навязчиво"
+       },
+       {
+        "i": 4,
+        "boredom": 6,
+        "stay": true,
+        "thought": "сутки, знакомая схема страха"
+       },
+       {
+        "i": 5,
+        "boredom": 6,
+        "stay": true,
+        "thought": "сердце, рвота, опять пугают"
+       },
+       {
+        "i": 6,
+        "boredom": 7,
+        "stay": false,
+        "thought": "тёмный против молочного, баян"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X19",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "коты в коробках, ну ок"
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "пакет, ладно, такое видел"
+       },
+       {
+        "i": 4,
+        "boredom": 6,
+        "stay": false,
+        "thought": "приют, учёные, опять формат"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X19",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "схема мозга, баян, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X27",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "коты в коробках, смешно"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "даже пакет, забавно"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "приют, учёные, ну интересно"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "три дня, посмотрю, что дальше"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "квадрат из скотча, прикольно"
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "опять учёные, но котики"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "тёплая коробка, логично"
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "тридцать градусов, жарко котам"
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "так почему? доскажи"
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "засадный хищник, круто"
+       },
+       {
+        "i": 12,
+        "boredom": 2,
+        "stay": true,
+        "thought": "проверю дома, коробку поставлю"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X27",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 6,
+        "stay": true,
+        "thought": "почему не выходит, ладно"
+       },
+       {
+        "i": 3,
+        "boredom": 7,
+        "stay": false,
+        "thought": "мозжечок, статика, скучно"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X27",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "формула, теобромин, интересно"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "я ем шоколад, и что"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "сутки в крови, жесть"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "судороги, страшно"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "тёмный опаснее, понятно"
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "маленькой собаке одной хватит"
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "большая собака, риск, ну"
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "а кошки? интрига"
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "кошки сладкое не чувствуют, ого"
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "если собака, дальше что?"
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "не шутка, понял"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X35",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "коты в коробках, нормально"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "пакет тоже, ну да"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "приют, интересно стало"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "три дня, посмотрю"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "квадрат из скотча, смешно"
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": true,
+        "thought": "учёные опять, но терпимо"
+       },
+       {
+        "i": 8,
+        "boredom": 6,
+        "stay": true,
+        "thought": "тепловизор, ну круто"
+       },
+       {
+        "i": 9,
+        "boredom": 7,
+        "stay": false,
+        "thought": "термометр, скучно, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X35",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 5,
+        "stay": true,
+        "thought": "нейрофизиология, ну ладно"
+       },
+       {
+        "i": 3,
+        "boredom": 6,
+        "stay": true,
+        "thought": "мозжечок, ладно, послушаю"
+       },
+       {
+        "i": 4,
+        "boredom": 7,
+        "stay": true,
+        "thought": "термин непонятный, но досмотрю"
+       },
+       {
+        "i": 5,
+        "boredom": 8,
+        "stay": false,
+        "thought": "сенсорные последствия, уже непонятно"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X35",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "теобромин, интересно"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "шоколад быстро, ну"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "сутки в крови, ого"
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "судороги, страшно"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "тёмный опаснее, пригодится"
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "маленькой одной плитки хватит"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "большой тоже риск"
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "а кошки? интересно"
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "сладкое не чувствуют, неожиданно"
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "если собака, что дальше"
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "не шутка, запомню"
+       }
+      ],
+      "finished": true,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     }
+    ]
+   }
+  },
+  {
+   "group": 3,
+   "model": "sonnet",
+   "r": {
+    "views": [
+     {
+      "viewer_id": "X04",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Где кот? Начало было интереснее."
+       },
+       {
+        "i": 3,
+        "boredom": 7,
+        "stay": true,
+        "thought": "Статичная картинка, скучнеет."
+       },
+       {
+        "i": 4,
+        "boredom": 9,
+        "stay": false,
+        "thought": "Лекция, это урок. Смахиваю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X04",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Мозг знает заранее, интересно."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Мозжечок, ладно, пока понятно."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Шкала падает, наглядно."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Робот щекочет, прикольный эксперимент."
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Жду, что будет с задержкой."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Задержка, сейчас будет интересно."
+       },
+       {
+        "i": 8,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Ха, и правда стало щекотно."
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про одежду, любопытно."
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Крысы смеются, смешно."
+       },
+       {
+        "i": 11,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Понятно, к чему идёт."
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ладно, попробую сама."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X04",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Не сахар, а что тогда?"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Людям можно, странно."
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный опаснее, неожиданно."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Так что же убивает?"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Теобромин, слышала, но досмотрю."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Сутки в крови, жуть."
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Симптомы страшные, надо знать."
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Повтор уже, но ладно."
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "А кошки? Интересно."
+       },
+       {
+        "i": 11,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Про сладкое новое, но тянут."
+       },
+       {
+        "i": 12,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Ясно, доскроллю до конца."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X12",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Не сахар? А что тогда?"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Мне можно, собаке нельзя."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Тёмный опаснее, надо запомнить."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ну скажи уже, что убивает."
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Теобромин, формулы пошли."
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Что-то слишком научно."
+       },
+       {
+        "i": 8,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Всё понятно, листаю дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X12",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 6,
+        "stay": true,
+        "thought": "А кот куда делся?"
+       },
+       {
+        "i": 3,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Скукота, научные объяснения. Дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X12",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Интересно, почему себя нельзя."
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Мозжечок, ну ладно."
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Понятно, а дальше что?"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Робот щекочет, забавно."
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Давай уже к сути."
+       },
+       {
+        "i": 7,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Задержка, любопытно, что выйдет."
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Смешно, сработало."
+       },
+       {
+        "i": 9,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Про одежду, это уже лишнее."
+       },
+       {
+        "i": 10,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Ответ дали, смахиваю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X20",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Хотела котика, а тут лекция."
+       },
+       {
+        "i": 3,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Скучно, листаю дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X20",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Мозг знает заранее, любопытно."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Мозжечок предсказывает, логично."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Приглушает ощущение, понятно."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Робот для щекотки, забавно."
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Что будет с задержкой?"
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Пятая доля секунды, ого."
+       },
+       {
+        "i": 8,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Ха, получилось, здорово."
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про одежду, полезно знать."
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Крысы смеются, мило."
+       },
+       {
+        "i": 11,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Сейчас снова попробую."
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Хорошо, попробую ещё раз."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X20",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Не сахар? Интересно, что тогда."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Мне нормально, а собаке нет."
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный опаснее, надо знать."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Так что же убивает?"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Теобромин, как кофеин, понятно."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Целые сутки, страшно."
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Симптомы жуткие, запомню."
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Это уже повторение."
+       },
+       {
+        "i": 10,
+        "boredom": 5,
+        "stay": true,
+        "thought": "А кошки, ну ладно."
+       },
+       {
+        "i": 11,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Затянули, суть уже поняла."
+       }
+      ],
+      "finished": false,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X28",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Обещали кота, а тут лекция."
+       },
+       {
+        "i": 3,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Баян с научным занудством, дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X28",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про это видела, но досмотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Мозжечок, знакомо."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ясно, шкала на нуле."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Робот, этого не видела."
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Жду задержку."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Пятая доля секунды, интересно."
+       },
+       {
+        "i": 8,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Ха, щекотно, хорошая подача."
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Про язык во рту, любопытно."
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Крысы смеются, обожаю."
+       },
+       {
+        "i": 11,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Понятно, чем закончится."
+       },
+       {
+        "i": 12,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Ладно, попробую."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X28",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Не сахар, а что?"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Нам можно, странно."
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный опаснее, важно знать."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Интрига, так что убивает?"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Теобромин, знаю, но досмотрю."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Сутки в крови, жутко."
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Симптомы, держу в голове."
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Повторяется, но собаку жалко."
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Про кошек, у меня есть."
+       },
+       {
+        "i": 11,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Про сладкое новое, интересно."
+       },
+       {
+        "i": 12,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Ясно, не дам собаке шоколад."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X36",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Какое-то занудство, не моё."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X36",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Мозг знает заранее, любопытно."
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Мозжечок, непонятное слово."
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Ну ладно, и что?"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Робот, это поинтереснее."
+       },
+       {
+        "i": 6,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Ну давай к главному."
+       },
+       {
+        "i": 7,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Что-то затянуто, листаю дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X36",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Не сахар? А что же?"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Мне ничего, а собаке плохо."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Тёмный хуже, надо запомнить."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Так что убивает собаку?"
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Теобромин, мудрёное слово."
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Про сутки поняла, дальше."
+       },
+       {
+        "i": 8,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Достаточно, суть я уловила."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     }
+    ]
+   }
+  },
+  {
+   "group": 4,
+   "model": "haiku",
+   "r": {
+    "views": [
+     {
+      "viewer_id": "X05",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "А собака-то при чём? Ладно, дальше"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный против молочного, интересное сравнение"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Сердце колотится, картинка понятная"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Рвота, судороги, мрачновато, но терплю"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Маленькая собака, жду вывода"
+       },
+       {
+        "i": 7,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Большой нужно больше, повтор, скучновато"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Кот и торт, неожиданный поворот"
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Так почему? Интрига зацепила"
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Теобромин, кофеин, ну понятно"
+       },
+       {
+        "i": 11,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Почему держится дольше, хочу дослушать"
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Концовка ожидаемая, но досмотрел"
+       }
+      ],
+      "finished": true,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X05",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ответ простой, кошке спокойнее, логично"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Засадный хищник, ого, любопытно"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Проверили в приюте, посмотрим"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Спит в коробке, картинка скучная"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тепловизор, прикольно, зацепило"
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Батарея, тридцать градусов, понятно"
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Квадрат из скотча, смешно"
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Даже без стенок, тоже интересно"
+       },
+       {
+        "i": 10,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Опять учёные проверяли, знакомый приём"
+       },
+       {
+        "i": 11,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Хочешь проверить, ну, тема закрыта"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X05",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Привык? Нет, цепляет вопрос"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Робот, технично, интересно"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Не щекотно, странно, продолжаю"
+       },
+       {
+        "i": 5,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Задержка, вот и загадка"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Смеётся, те же руки, ага"
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Что изменилось, хочу узнать"
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Мозжечок, интересно, как работает"
+       },
+       {
+        "i": 9,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Шкала растёт, логично"
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Одежда и язык, неожиданно"
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Крысы смеются ультразвуком, забавно"
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Попробую ещё раз, почему бы нет"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": true,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X13",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Ответ дали сразу, баян, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X13",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Понятно, классический заход с щекоткой"
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Учёные опять, знакомый шаблон"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Щёточка, ну, допустим"
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Задержка, вот это уже интересно"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Смеётся, ладно, досмотрю"
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Почему, вопрос ещё держит"
+       },
+       {
+        "i": 8,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Мозг-анимация, стандартный научпоп"
+       },
+       {
+        "i": 9,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Шкалы и графики, пора листать"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X13",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ну съел и ничего, как всегда"
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Тёмный против молочного, опять сравнение"
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Кардиограмма, очередной ужастик"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Рвота, судороги, ладно"
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Маленькая собака, повтор формулы"
+       },
+       {
+        "i": 7,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Большой нужно больше, хватит, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X21",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ответ простой, ну, посмотрим"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Засадный хищник, звучит круто"
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Настоящий эксперимент, интересно"
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Спокойнее, логично, жду дальше"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Тепловизор, ого, красиво"
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Батарея, смешно и понятно"
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Квадрат из скотча, нелепо, но смешно"
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Без стенок, неожиданно"
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Учёные опять, ну, ладно"
+       },
+       {
+        "i": 11,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Хочешь проверить, да, интересно"
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Поставлю коробку, почему бы нет"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X21",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Привык? Нет, сразу цепляет"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Робот, интересный эксперимент"
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Не щекотно, странно, дальше"
+       },
+       {
+        "i": 5,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Задержка, вот это поворот"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Смеётся, те же руки, круто"
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Почему? Хочу понять"
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Мозжечок, классно объясняют"
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Задержка ломает предсказание, логично"
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Одежда и язык, неожиданно"
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Крысы смеются, забавно"
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Попробую, пожалуй"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": true,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X21",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Съесть и ничего, интрига"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный опаснее, ну, ок"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Сердце колотится, понятно"
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Рвота, судороги, жёстко"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Маленькая собака, ну, дальше"
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Большой нужно больше, очевидно, скучно"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X29",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ответ простой, логично, посмотрю"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Засадный хищник, ну, любопытно"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Приют, сравнение, нормально"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Спит в коробке, скучновато"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Тепловизор, картинка интересная"
+       },
+       {
+        "i": 7,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Батарея, ну, понятно"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Квадрат из скотча, смешно"
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Без стенок, повтор идеи"
+       },
+       {
+        "i": 10,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Опять учёные, тема исчерпана, пролистаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X29",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Привык? Нет, цепляет"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Робот, интересно, тех-эксперимент"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Не щекотно, странно, продолжаю"
+       },
+       {
+        "i": 5,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Задержка, вот это поворот"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Смеётся, те же руки, забавно"
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Почему? Хочу разобраться"
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Мозжечок, понятно и любопытно"
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Задержка ломает предсказание, логично"
+       },
+       {
+        "i": 10,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Одежда и язык, ну, очевидно"
+       },
+       {
+        "i": 11,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Крысы смеются, забавно"
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Проверю на себе, почему нет"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": true,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X29",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Съесть плитку и ничего, интрига"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный опаснее, понятное сравнение"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Кардиограмма, ок, посмотрю"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Рвота, судороги, мрачновато"
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Маленькая собака, ну, дальше"
+       },
+       {
+        "i": 7,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Большой нужно больше, скучновато"
+       },
+       {
+        "i": 8,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Кот и торт, неожиданно, но вяло"
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Так почему? Интрига держит"
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Теобромин, кофеин, понятно"
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Метаболизм интересен, досмотрю"
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Не шутка, досмотрел"
+       }
+      ],
+      "finished": true,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X37",
+      "video": "R500",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Ну ладно, посмотрю ещё немного"
+       },
+       {
+        "i": 3,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Опять кошки и баян, листаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X37",
+      "video": "R566",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Привык? Нет, ладно, цепляет"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Учёные опять, баян, но ок"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Щёточка, знакомо, досмотрю"
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Задержка, вот это интересно"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Смеётся, и я бы смеялся"
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Почему? Хочу узнать"
+       },
+       {
+        "i": 8,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Мозг-анимация, баян, но терплю"
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Шкала растёт, ну норм"
+       },
+       {
+        "i": 10,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Одежда и язык, очевидно"
+       },
+       {
+        "i": 11,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Крысы смеются, угарно"
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Попробую, забавно выйдет"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": true,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X37",
+      "video": "R543",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Съесть и ничего, опять шок-шорт"
+       },
+       {
+        "i": 3,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Тёмный опаснее, баян, пролистываю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     }
+    ]
+   }
+  },
+  {
+   "group": 5,
+   "model": "sonnet",
+   "r": {
+    "views": [
+     {
+      "viewer_id": "X06",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Ну и почему же кот?"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ладно, проверили в приюте, любопытно"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Что за разница, давай уже"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Странное? Ну покажи"
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Смешно, кот в квадрате из скотча"
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Сейчас объяснят, наверное"
+       },
+       {
+        "i": 8,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Лекция пошла, хватит, листаю дальше"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X06",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Правда не выходит, странно"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ну да, это я и так знаю"
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Робот какой-то, ладно"
+       },
+       {
+        "i": 5,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Не щекотно, и что дальше"
+       },
+       {
+        "i": 6,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Задержка? Интересно, куда ведёт"
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": true,
+        "thought": "О, щекотно стало, неожиданно"
+       },
+       {
+        "i": 8,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Крысы, ну всё, ответ получила"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X06",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Токсикология? Это урок, свайп"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X14",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Коты, хочу узнать почему"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Кошки в клетках, жалко и интересно"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Что там через три дня?"
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ого, самое странное, жду"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Хахаха, кот в квадрате из скотча"
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Да, реально, зачем им это"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Засадный хищник, ничего себе"
+       },
+       {
+        "i": 9,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Спит такой милый"
+       },
+       {
+        "i": 10,
+        "boredom": 5,
+        "stay": true,
+        "traits": "",
+        "thought": "Тепловизор прикольный, ладно"
+       },
+       {
+        "i": 11,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Сейчас закончится, досмотрю"
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Надо коробку поставить, проверю"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X14",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Сейчас проверю, и правда нет"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ага, пятки тоже не получается"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Робот щекочет, прикольно"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Не щекотно, ну и?"
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Задержка, интересно, что будет"
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ого, смеётся, работает"
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Крысы смеются, это смешно"
+       },
+       {
+        "i": 9,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Рукав, ну такое, затянуто"
+       },
+       {
+        "i": 10,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Уже длинно, пролистну"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X14",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Метилксантины? Как в школе, нет"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X22",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про коробку уже видела, но ладно"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Приют, исследование, знакомо"
+       },
+       {
+        "i": 4,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Баян, знаю как заканчивается, свайп"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X22",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Хм, про самощекотку что-то слышала"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ну, пятки тоже не вариант"
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Робот, помню этот опыт вроде"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Да, да, дальше про задержку"
+       },
+       {
+        "i": 6,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Ага, задержка, всё как я думала"
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Понятно, мозжечок будет, баян, свайп"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X22",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Слайды как на паре, нет"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X30",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Не из любопытства? А из чего"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Какие-то учёные, ну ладно"
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Три дня, и что там"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Самое странное, ну давай"
+       },
+       {
+        "i": 6,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Скотч, ну ок, мне уже скучно"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X30",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ну да, не выходит"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Подмышки, пятки, понятно"
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Робот это уже интереснее"
+       },
+       {
+        "i": 5,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Не щекотно, ясно, листаю дальше"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X30",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Какая токсикология, я на обеде"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X38",
+      "video": "R508",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Точно, у меня тоже не выходит"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Интересно, а почему так"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Робот для щекотки, забавно"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Не щекотно, жду подвох"
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Задержка, вот оно, интересно"
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Ха, получилось, здорово"
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Крысы смеются, мило"
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Точно, одежду не чувствую"
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Так почему, жду ответ"
+       },
+       {
+        "i": 11,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Мозжечок, логично, прикольно"
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Пойду попробую ещё раз"
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X38",
+      "video": "R574",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Лекция, не хочу, дальше"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X38",
+      "video": "R531",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Коты, ладно, посмотрим почему"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Приют, опыт, нормально"
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Три дня, и что там"
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Странное, ну ладно"
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Скотч смешной, кот сидит"
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Так зачем, давай быстрее"
+       },
+       {
+        "i": 8,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Хищник, понятно, дальше пролистаю"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     }
+    ]
+   }
+  },
+  {
+   "group": 6,
+   "model": "haiku",
+   "r": {
+    "views": [
+     {
+      "viewer_id": "X07",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Коты в коробках, мило, пока смотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ладно, посмотрю дальше, интересно."
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Эксперимент в приюте, уже любопытно."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Три дня, жду результата."
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Квадраты из скотча, забавно."
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Учёные опять, баян. Листаю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X07",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Схема мозга, лекция пошла. Листаю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X07",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Теобромин, химия, но тема цепляет."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Быстро расщепляет, ну, ладно."
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "У собаки держится сутки? Неожиданно."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Сердце колотится, жёстко."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный опаснее, полезно знать."
+       },
+       {
+        "i": 7,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Маленькой собаке одной плитки хватит."
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Большой тоже рискует, понятно."
+       },
+       {
+        "i": 9,
+        "boredom": 2,
+        "stay": true,
+        "thought": "А кошки? Вот это поворот."
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Кошки не едят сладкое, интересно."
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Так если собака, что дальше?"
+       },
+       {
+        "i": 12,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Досмотрел, полезная штука."
+       }
+      ],
+      "finished": true,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X15",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Котики в коробках, сразу приятно."
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Мелкие коробки, забавно смотреть."
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Приют и эксперимент, интересно."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Три дня, хочу увидеть разницу."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Кот в квадрате, смешно же."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Коты в квадратах, опять учёные."
+       },
+       {
+        "i": 8,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Тепловизор, кот светится, круто."
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Термометр, не понял, но ок."
+       },
+       {
+        "i": 10,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Так почему? Сейчас скажут."
+       },
+       {
+        "i": 11,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Засадный хищник, звучит здорово."
+       },
+       {
+        "i": 12,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Ну проверю, поставлю коробку."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X15",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Схема мозга, ну ладно, подожду."
+       },
+       {
+        "i": 3,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Мозжечок, опять текст, скучно."
+       },
+       {
+        "i": 4,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Эфферентная копия, не понял, листаю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X15",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Шоколад собаке, неожиданно, смотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Расщепляет быстро, понятно."
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Собака держится сутки, жалко её."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Судороги, серьёзно, смотрю дальше."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный опаснее, полезно знать."
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Маленькой собаке одной плитки хватит."
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Большой тоже рискует, понятно."
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "А кошки тоже опасны, ого."
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Кошки не едят сладкое, ок."
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Так если собака, дальше что?"
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Шоколад не шутка, ну да."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X23",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Коты в коробках, нормально, смотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Пакет тоже, забавно, листаю дальше."
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Приют, эксперимент, интересно."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Три дня, жду результат."
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Квадраты из скотча, ну ладно."
+       },
+       {
+        "i": 7,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Учёные опять, но пока терплю."
+       },
+       {
+        "i": 8,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Тепловизор, любопытно, кот светится."
+       },
+       {
+        "i": 9,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Тридцать градусов, и что? Листаю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X23",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Нейрофизиология, ну давай, послушаю."
+       },
+       {
+        "i": 3,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Мозжечок, схема, уже тянет."
+       },
+       {
+        "i": 4,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Эфферентная копия, всё, выключаюсь."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X23",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Теобромин, интересно, про еду вроде."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Расщепляет быстро, понятно."
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Собака держится сутки, неожиданно."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Накапливается, жутковато, смотрю."
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Тёмный шоколад в разы, интересно."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Маленькой собаке одной плитки, ого."
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Большой тоже риск, понятно."
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "А кошкам тоже опасен, ну."
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Кошки не едят сладкое, ок."
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Так если собака, ждём концовку."
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Шоколад не шутка, ясно."
+       }
+      ],
+      "finished": true,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X31",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Опять лекция со схемой, ну секунду."
+       },
+       {
+        "i": 3,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Мозжечок, эфферентная копия, баян. Пролистываю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X31",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Теобромин, полезно, про здоровье."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Расщепляется быстро, логично."
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Собака держится сутки, ясно."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Сердце, судороги, серьёзно."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный опаснее, запомню."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Маленькой собаке одной плитки."
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Большой больше, но риск есть."
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "А кошкам тоже нельзя, ок."
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Кошки не чувствуют сладкого, интересно."
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Так если собака, ладно."
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Шоколад не шутка, понятно."
+       }
+      ],
+      "finished": true,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X31",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Коты в коробках, ладно, смотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Пакет тоже, ну забавно."
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Приют, эксперимент, опять учёные?"
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Три дня, ждём разницу."
+       },
+       {
+        "i": 6,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Квадраты из скотча, уже видел."
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Учёные опять, баян. Листаю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X39",
+      "video": "R562",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Коты в коробках, прикольно, смотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Маленькие коробки, пакет, смешно."
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Приют, эксперимент, интересно."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Три дня, хочу посмотреть."
+       },
+       {
+        "i": 6,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Коты в квадратах, ржу."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Опять учёные, но ладно."
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тепловизор, круто, кот светится."
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Термометр скучновато, но досмотрю."
+       },
+       {
+        "i": 10,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Так почему? Интрига."
+       },
+       {
+        "i": 11,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Засадный хищник, крутая фраза."
+       },
+       {
+        "i": 12,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Проверю, поставлю коробку."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": true,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X39",
+      "video": "R539",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Схема мозга, скучно, но подожду."
+       },
+       {
+        "i": 3,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Мозжечок, опять текст, тухло."
+       },
+       {
+        "i": 4,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Эфферентная копия, не понял, листаю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X39",
+      "video": "R570",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Теобромин, химия, но интересно."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Расщепляет быстро, ну понятно."
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Собака держится сутки, жалко."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Сердце колотится, жёстко."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный опаснее, запомню."
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Маленькой собаке одной плитки."
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Большой, риск тоже."
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "А кошки? Про них тоже."
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Кошки не едят сладкое, ок."
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Так если собака, дальше что?"
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Шоколад не шутка, понятно."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     }
+    ]
+   }
+  },
+  {
+   "group": 7,
+   "model": "sonnet",
+   "r": {
+    "views": [
+     {
+      "viewer_id": "X08",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 7,
+        "stay": false,
+        "thought": "Обещали кота, а читают лекцию. Дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X08",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Интересно, почему не получается."
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Мозжечок, надо же."
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Понятно, приглушает."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Робот, любопытно, что дальше."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ну, давай к сути."
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Задержка, вот оно."
+       },
+       {
+        "i": 8,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Ага, смешно, сработало."
+       },
+       {
+        "i": 9,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Про одежду не думала, здорово."
+       },
+       {
+        "i": 10,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Крысы смеются, забавно."
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Сейчас попробую."
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Хорошо, поделюсь с дочкой."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X08",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Не сахар? Удивительно."
+       },
+       {
+        "i": 3,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Почему тогда собаке нельзя?"
+       },
+       {
+        "i": 4,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Тёмный опаснее, не знала."
+       },
+       {
+        "i": 5,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Да, что же убивает?"
+       },
+       {
+        "i": 6,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Теобромин, запомню."
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thproduced": "x",
+        "thought": "Сутки в крови, страшно."
+       },
+       {
+        "i": 8,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Ужас, надо знать."
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Понятно, плитки хватит."
+       },
+       {
+        "i": 10,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про кошек тоже полезно."
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про сладкое любопытно."
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Полезно, перешлю знакомым."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": true,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X16",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Обман, лекция. Мимо."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X16",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про это уже видела."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Мозжечок, знаю."
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Баян, но ладно."
+       },
+       {
+        "i": 5,
+        "boredom": 5,
+        "stay": false,
+        "thought": "Робот известный. Смахиваю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X16",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Собаки, ладно, смотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный шоколад, знаю уже."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Ну давай к теобромину."
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Понятно, куда идёт."
+       },
+       {
+        "i": 6,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Теобромин, это баян. Дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X24",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Хм, и правда не щекотно."
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Мозжечок, ну ладно."
+       },
+       {
+        "i": 4,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Понятно уже."
+       },
+       {
+        "i": 5,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Робот, это интереснее."
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Ну быстрее."
+       },
+       {
+        "i": 7,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Задержка, окей."
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Смешно, он смеётся."
+       },
+       {
+        "i": 9,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Про язык во рту, хватит."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X24",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Не сахар, а что?"
+       },
+       {
+        "i": 3,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Странно, почему мне можно."
+       },
+       {
+        "i": 4,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Тёмный опаснее, окей."
+       },
+       {
+        "i": 5,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ну скажи уже."
+       },
+       {
+        "i": 6,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Теобромин, формула, скучновато."
+       },
+       {
+        "i": 7,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Всё понятно, смахиваю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X24",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Какая лекция, нет."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X32",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Скучно, где кот?"
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X32",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Правда, не щекотно!"
+       },
+       {
+        "i": 3,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Мозг предсказывает, прикольно."
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Ага, понятно."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Робот, жду продолжения."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Давай дальше."
+       },
+       {
+        "i": 7,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Что будет с задержкой?"
+       },
+       {
+        "i": 8,
+        "boredom": 1,
+        "stay": true,
+        "thought": "Ха, смеётся, круто."
+       },
+       {
+        "i": 9,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Про язык во рту странно."
+       },
+       {
+        "i": 10,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Крысы смеются, мило."
+       },
+       {
+        "i": 11,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Сейчас ещё попробую."
+       },
+       {
+        "i": 12,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Закончилось, прикольно."
+       }
+      ],
+      "finished": true,
+      "like": true,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X32",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Не сахар? Что тогда?"
+       },
+       {
+        "i": 3,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Почему мне можно?"
+       },
+       {
+        "i": 4,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Тёмный хуже, надо запомнить."
+       },
+       {
+        "i": 5,
+        "boredom": 2,
+        "stay": true,
+        "thought": "Ну скажи уже."
+       },
+       {
+        "i": 6,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Теобромин, как кофеин."
+       },
+       {
+        "i": 7,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Сутки в крови, жуть."
+       },
+       {
+        "i": 8,
+        "boredom": 3,
+        "stay": true,
+        "thought": "Бедные собаки."
+       },
+       {
+        "i": 9,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Поняла, плитки хватит."
+       },
+       {
+        "i": 10,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Про кошек, ладно."
+       },
+       {
+        "i": 11,
+        "boredom": 5,
+        "stay": false,
+        "thought": "Про сладкое мимо, хватит."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X40",
+      "video": "R512",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Знаю, про теобромин."
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Баян, но досмотрю чуть."
+       },
+       {
+        "i": 4,
+        "boredom": 6,
+        "stay": true,
+        "thought": "Всё известно."
+       },
+       {
+        "i": 5,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Ответ знаю, смахиваю."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X40",
+      "video": "R504",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 8,
+        "stay": false,
+        "thought": "Лекция вместо кота, нет."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     },
+     {
+      "viewer_id": "X40",
+      "video": "R535",
+      "chunks": [
+       {
+        "i": 2,
+        "boredom": 4,
+        "stay": true,
+        "thought": "Знакомая тема, посмотрю."
+       },
+       {
+        "i": 3,
+        "boredom": 5,
+        "stay": true,
+        "thought": "Мозжечок, видела."
+       },
+       {
+        "i": 4,
+        "boredom": 6,
+        "stay": false,
+        "thought": "Баян, всё знаю. Дальше."
+       }
+      ],
+      "finished": false,
+      "like": false,
+      "share": false,
+      "rewatch": false,
+      "subscribe": false
+     }
+    ]
+   }
+  }
+ ],
+ "factcheck": {
+  "issues": [
+   {
+    "topic": "cats",
+    "claim": "Поставь коробку на пол — через минуту там будет кот",
+    "verdict": "упрощено_допустимо",
+    "fix": "Поставь коробку на пол — скорее всего, кот скоро в неё залезет."
+   },
+   {
+    "topic": "cats",
+    "claim": "Это работает почти с любой кошкой: маленькая коробка, большая, даже пакет",
+    "verdict": "спорно",
+    "fix": "Так делают многие кошки, но не все. Пакеты лучше не давать: кошка может в них запутаться или задохнуться."
+   },
+   {
+    "topic": "cats",
+    "claim": "Кошки лезут в коробки не из любопытства («Думаешь, из любопытства? Нет.»)",
+    "verdict": "спорно",
+    "fix": "Дело не только в любопытстве: укрытие помогает кошке справиться со стрессом."
+   },
+   {
+    "topic": "cats",
+    "claim": "Кошка — засадный хищник: её не видно, а она видит всё; поэтому в коробке ей спокойнее / укрытие даёт чувство безопасности",
+    "verdict": "упрощено_допустимо",
+    "fix": "Кошки любят прятаться: в укрытии их не видно, а сами они наблюдают. Это помогает им справляться со стрессом. Но это объяснение — гипотеза, а не доказанный механизм."
+   },
+   {
+    "topic": "cats",
+    "claim": "В приюте одним кошкам дали коробки, другим нет; кошки с коробками успокаивались быстрее (исследование 2014 года, Нидерланды)",
+    "verdict": "верно",
+    "fix": "— (Vinke и соавт., 2014, Утрехт, 19 кошек; выборка маленькая, поэтому лучше сказать «в небольшом исследовании».)"
+   },
+   {
+    "topic": "cats",
+    "claim": "Через три дня увидели разницу",
+    "verdict": "упрощено_допустимо",
+    "fix": "На третий день у кошек с коробками стресс был заметно ниже, а через две недели разница исчезла: коробка помогает быстрее привыкнуть к новому месту."
+   },
+   {
+    "topic": "cats",
+    "claim": "Картон держит тепло / обладает теплоизоляционными свойствами — поэтому кошкам нравятся коробки",
+    "verdict": "упрощено_допустимо",
+    "fix": "Картон немного держит тепло. Есть гипотеза, что это тоже привлекает кошек, но её напрямую не проверяли."
+   },
+   {
+    "topic": "cats",
+    "claim": "Кошкам комфортно при тридцати с лишним градусах; термонейтральная зона кошек выше, чем у человека",
+    "verdict": "верно",
+    "fix": "— (по распространённым оценкам, примерно 30–38 °C)"
+   },
+   {
+    "topic": "cats",
+    "claim": "Кошки садятся даже в квадрат из скотча на полу, даже без стенок; это проверяли учёные / кошки проявляют интерес к замкнутым контурам",
+    "verdict": "упрощено_допустимо",
+    "fix": "В исследовании 2021 года, где опыты дома ставили сами владельцы, некоторые кошки садились в нарисованный на полу квадрат и даже в иллюзорный, от которого есть только уголки. Но участвовала лишь часть кошек, так что вывод предварительный."
+   },
+   {
+    "topic": "cats",
+    "claim": "Таким образом, это объясняется сочетанием факторов (безопасность, тепло, контуры)",
+    "verdict": "упрощено_допустимо",
+    "fix": "Скорее всего, тут действует несколько причин сразу, и доказана из них в основном одна: укрытие снижает стресс."
+   },
+   {
+    "topic": "tickle",
+    "claim": "Пощекотать себя не выходит ни у кого — ни подмышки, ни пятки",
+    "verdict": "спорно",
+    "fix": "У большинства людей не выходит. Себя почти невозможно пощекотать, ощущение заметно слабее."
+   },
+   {
+    "topic": "tickle",
+    "claim": "Дело не в привычке к своим рукам: мозг заранее предсказывает ощущение от своего движения и приглушает его",
+    "verdict": "верно",
+    "fix": "—"
+   },
+   {
+    "topic": "tickle",
+    "claim": "Мозжечок предсказывает ощущение от движения и приглушает его",
+    "verdict": "упрощено_допустимо",
+    "fix": "Важную роль в этом предсказании, судя по исследованиям, играет мозжечок."
+   },
+   {
+    "topic": "tickle",
+    "claim": "Мозжечок формирует эфферентную копию моторной команды",
+    "verdict": "неверно",
+    "fix": "Мозжечок использует эфферентную копию моторной команды, то есть её копию, чтобы предсказать, что почувствует тело."
+   },
+   {
+    "topic": "tickle",
+    "claim": "Учёные (Блейкмор и коллеги) сделали робота: двигаешь рычаг — робот касается твоей ладони, и это не щекотно",
+    "verdict": "верно",
+    "fix": "— (Blakemore, Wolpert, Frith, 1998–1999)"
+   },
+   {
+    "topic": "tickle",
+    "claim": "Добавили задержку в пятую долю секунды (200 мс) — и стало щекотно / ощущения усиливались",
+    "verdict": "упрощено_допустимо",
+    "fix": "Чем больше была задержка, тем щекотнее становилось. При 200 миллисекундах ощущение было почти как от чужого прикосновения."
+   },
+   {
+    "topic": "tickle",
+    "claim": "Мозг не успел предсказать / задержка ломает предсказание",
+    "verdict": "упрощено_допустимо",
+    "fix": "Ощущение перестаёт совпадать с предсказанием по времени, и мозг его больше не приглушает."
+   },
+   {
+    "topic": "tickle",
+    "claim": "Та же система не даёт тебе всё время чувствовать одежду и свой язык во рту / аналогичный механизм подавляет восприятие одежды",
+    "verdict": "неверно",
+    "fix": "Одежду и язык во рту мы перестаём замечать в основном потому, что рецепторы привыкают к постоянному давлению и мозг отфильтровывает неважные сигналы. Это другой механизм, не предсказание движения."
+   },
+   {
+    "topic": "tickle",
+    "claim": "Крыс тоже можно щекотать — они смеются ультразвуком",
+    "verdict": "упрощено_допустимо",
+    "fix": "Если крыс щекотать, они издают ультразвуковые писки. Учёные сравнивают их со смехом."
+   },
+   {
+    "topic": "tickle",
+    "claim": "Щекотка требует непредсказуемости",
+    "verdict": "упрощено_допустимо",
+    "fix": "Щекотно бывает, когда прикосновение не совпадает с тем, что мозг ожидал."
+   },
+   {
+    "topic": "choco",
+    "claim": "Одна плитка тёмного шоколада может убить маленькую собаку",
+    "verdict": "упрощено_допустимо",
+    "fix": "Плитка тёмного шоколада может тяжело отравить маленькую собаку, а без помощи ветеринара даже убить."
+   },
+   {
+    "topic": "choco",
+    "claim": "Дело не в сахаре; в тёмном шоколаде сахара меньше, но он опаснее",
+    "verdict": "верно",
+    "fix": "—"
+   },
+   {
+    "topic": "choco",
+    "claim": "Виновато вещество теобромин — родственник кофеина; это алкалоид группы метилксантинов; какао-бобы содержат теобромин и кофеин",
+    "verdict": "верно",
+    "fix": "— (кофеин из шоколада тоже вносит вклад в отравление)"
+   },
+   {
+    "topic": "choco",
+    "claim": "Ты можешь съесть ту же плитку — и ничего",
+    "verdict": "верно",
+    "fix": "—"
+   },
+   {
+    "topic": "choco",
+    "claim": "Ты расщепляешь теобромин быстро, а у собаки он держится в крови почти сутки; период полувыведения у собак значительно дольше",
+    "verdict": "упрощено_допустимо",
+    "fix": "У человека половина теобромина выводится примерно за 6–10 часов, у собаки — примерно за 17–18 часов, а целиком на это уходят дни."
+   },
+   {
+    "topic": "choco",
+    "claim": "Медленное выведение у собак связано с особенностями печёночного метаболизма",
+    "verdict": "верно",
+    "fix": "—"
+   },
+   {
+    "topic": "choco",
+    "claim": "Теобромин у собаки накапливается",
+    "verdict": "упрощено_допустимо",
+    "fix": "Теобромин долго циркулирует в организме, а если собака снова съест шоколад, он накапливается."
+   },
+   {
+    "topic": "choco",
+    "claim": "Симптомы: сердце колотится (тахикардия), рвота, судороги",
+    "verdict": "верно",
+    "fix": "—"
+   },
+   {
+    "topic": "choco",
+    "claim": "Порядок симптомов: сначала сердце начинает колотиться, потом рвота, потом судороги",
+    "verdict": "неверно",
+    "fix": "Обычно сначала рвота и беспокойство, потом учащённое сердцебиение, дрожь и в тяжёлых случаях судороги."
+   },
+   {
+    "topic": "choco",
+    "claim": "В тёмном (горьком) шоколаде теобромина в разы больше, чем в молочном",
+    "verdict": "верно",
+    "fix": "— (в тёмном примерно в 3–6 раз больше, в зависимости от доли какао)"
+   },
+   {
+    "topic": "choco",
+    "claim": "Маленькой собаке может хватить одной плитки; большой нужно больше, но риск тоже есть; токсичность зависит от дозы на килограмм веса",
+    "verdict": "верно",
+    "fix": "—"
+   },
+   {
+    "topic": "choco",
+    "claim": "Кошкам шоколад тоже опасен, но они его почти не едят / реже употребляют",
+    "verdict": "верно",
+    "fix": "—"
+   },
+   {
+    "topic": "choco",
+    "claim": "Кошки не едят шоколад (без «почти»)",
+    "verdict": "упрощено_допустимо",
+    "fix": "Кошки едят шоколад редко, но иногда всё-таки едят."
+   },
+   {
+    "topic": "choco",
+    "claim": "Кошки вообще не чувствуют сладкого",
+    "verdict": "верно",
+    "fix": "— (ген вкусового рецептора сладкого Tas1r2 у кошачьих не работает)"
+   },
+   {
+    "topic": "choco",
+    "claim": "Шоколад следует хранить недоступно для животных",
+    "verdict": "верно",
+    "fix": "—"
+   }
+  ]
+ }
+}
