@@ -1,0 +1,5488 @@
+{
+ "codebook": {
+  "K400": {
+   "kind": "T",
+   "topic": "cats",
+   "hook": "A_вопрос",
+   "text": "Почему кошки любят коробки?"
+  },
+  "K453": {
+   "kind": "T",
+   "topic": "cats",
+   "hook": "B_опровержение",
+   "text": "Кошки лезут в коробки не из любопытства"
+  },
+  "K409": {
+   "kind": "T",
+   "topic": "cats",
+   "hook": "C_вызов",
+   "text": "Поставь коробку на пол — через минуту там будет кот. Вот почему"
+  },
+  "K462": {
+   "kind": "T",
+   "topic": "cats",
+   "hook": "D_конкретика",
+   "text": "Кошкам в приюте дали коробки. Через 3 дня учёные увидели разницу"
+  },
+  "K418": {
+   "kind": "T",
+   "topic": "tickle",
+   "hook": "A_вопрос",
+   "text": "Почему нельзя пощекотать самого себя?"
+  },
+  "K471": {
+   "kind": "T",
+   "topic": "tickle",
+   "hook": "B_опровержение",
+   "text": "Ты не можешь пощекотать себя. Виноват твой мозг"
+  },
+  "K427": {
+   "kind": "T",
+   "topic": "tickle",
+   "hook": "C_вызов",
+   "text": "Попробуй пощекотать себя прямо сейчас. Не выходит?"
+  },
+  "K480": {
+   "kind": "T",
+   "topic": "tickle",
+   "hook": "D_конкретика",
+   "text": "Учёные сделали робота, который щекочет тебя твоей же рукой"
+  },
+  "K436": {
+   "kind": "T",
+   "topic": "choco",
+   "hook": "A_вопрос",
+   "text": "Почему шоколад опасен для собак?"
+  },
+  "K489": {
+   "kind": "T",
+   "topic": "choco",
+   "hook": "B_опровержение",
+   "text": "Для собаки шоколад — яд. А тебе — ничего"
+  },
+  "K445": {
+   "kind": "T",
+   "topic": "choco",
+   "hook": "C_вызов",
+   "text": "Если у тебя есть собака — убери шоколад повыше. Вот почему"
+  },
+  "K401": {
+   "kind": "T",
+   "topic": "choco",
+   "hook": "D_конкретика",
+   "text": "Одна плитка тёмного шоколада может убить маленькую собаку"
+  },
+  "K454": {
+   "kind": "T",
+   "topic": "jerk",
+   "hook": "A_вопрос",
+   "text": "Почему мы вздрагиваем, когда засыпаем?"
+  },
+  "K410": {
+   "kind": "T",
+   "topic": "jerk",
+   "hook": "B_опровержение",
+   "text": "Дёргаешься, когда засыпаешь? С мозгом всё в порядке"
+  },
+  "K463": {
+   "kind": "T",
+   "topic": "jerk",
+   "hook": "C_вызов",
+   "text": "Вспомни: засыпаешь — и вдруг резко дёргаешься. Было?"
+  },
+  "K419": {
+   "kind": "T",
+   "topic": "jerk",
+   "hook": "D_конкретика",
+   "text": "70% людей дёргаются, засыпая. Учёные до сих пор спорят почему"
+  },
+  "K472": {
+   "kind": "T",
+   "topic": "sky",
+   "hook": "A_вопрос",
+   "text": "Почему небо голубое?"
+  },
+  "K428": {
+   "kind": "T",
+   "topic": "sky",
+   "hook": "B_опровержение",
+   "text": "Небо должно быть фиолетовым"
+  },
+  "K481": {
+   "kind": "T",
+   "topic": "sky",
+   "hook": "C_вызов",
+   "text": "Посмотри на небо. Оно не того цвета"
+  },
+  "K437": {
+   "kind": "T",
+   "topic": "sky",
+   "hook": "D_конкретика",
+   "text": "На Марсе закаты голубые. А у нас — наоборот"
+  },
+  "K490": {
+   "kind": "T",
+   "topic": "fingers",
+   "hook": "A_вопрос",
+   "text": "Почему пальцы морщатся в воде?"
+  },
+  "K446": {
+   "kind": "T",
+   "topic": "fingers",
+   "hook": "B_опровержение",
+   "text": "Пальцы в воде не набухают. Это команда твоих нервов"
+  },
+  "K402": {
+   "kind": "T",
+   "topic": "fingers",
+   "hook": "C_вызов",
+   "text": "Вспомни пальцы после ванны. Это не вода"
+  },
+  "K455": {
+   "kind": "T",
+   "topic": "fingers",
+   "hook": "D_конкретика",
+   "text": "У людей с повреждёнными нервами пальцы в воде не морщатся"
+  },
+  "K411": {
+   "kind": "D",
+   "text": "он сделал это специально 😭"
+  },
+  "K464": {
+   "kind": "D",
+   "text": "девушка танцует популярный тренд"
+  },
+  "K420": {
+   "kind": "D",
+   "text": "Как почистить яйцо за 3 секунды"
+  },
+  "K473": {
+   "kind": "D",
+   "text": "Самый нелепый гол сезона"
+  },
+  "K429": {
+   "kind": "D",
+   "text": "Пранканул друга в лифте"
+  },
+  "K482": {
+   "kind": "D",
+   "text": "Ленивые хачапури за 5 минут"
+  },
+  "K438": {
+   "kind": "D",
+   "text": "5 фактов о космосе, от которых не уснёшь"
+  },
+  "K491": {
+   "kind": "D",
+   "text": "Что будет, если не спать 11 дней?"
+  },
+  "K447": {
+   "kind": "D",
+   "text": "Тебе врали про «правило 5 секунд»"
+  },
+  "K403": {
+   "kind": "D",
+   "text": "Съел 100 яиц за неделю"
+  }
+ },
+ "viewers": [
+  {
+   "id": "W01",
+   "name": "Даня",
+   "gender": "м",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "на перемене/в перерыве",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "игры и мемы",
+    "путешествия"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W02",
+   "name": "Лиза",
+   "gender": "ж",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "в очереди",
+   "fatigue": "средне",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "спорт",
+    "игры и мемы"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W03",
+   "name": "Егор",
+   "gender": "м",
+   "age": "21 год",
+   "job": "студент",
+   "context": "вечером на диване",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "музыка",
+    "спорт"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W04",
+   "name": "Юля",
+   "gender": "ж",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "в обед",
+   "fatigue": "средне",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "еда и быт",
+    "музыка"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W05",
+   "name": "Артём",
+   "gender": "м",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "лёжа перед сном",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "история и наука",
+    "еда и быт"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W06",
+   "name": "Света",
+   "gender": "ж",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "в метро/автобусе",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "отношения и психология",
+    "история и наука"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W07",
+   "name": "Миша",
+   "gender": "м",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "на перемене/в перерыве",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "красота и здоровье",
+    "отношения и психология"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W08",
+   "name": "Соня",
+   "gender": "ж",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "в очереди",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "кино и сериалы",
+    "красота и здоровье"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W09",
+   "name": "Кирилл",
+   "gender": "м",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "вечером на диване",
+   "fatigue": "средне",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "техника и авто",
+    "кино и сериалы"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W10",
+   "name": "Даша",
+   "gender": "ж",
+   "age": "21 год",
+   "job": "студент",
+   "context": "в обед",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "деньги и работа",
+    "техника и авто"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W11",
+   "name": "Паша",
+   "gender": "м",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "лёжа перед сном",
+   "fatigue": "средне",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "животные",
+    "деньги и работа"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W12",
+   "name": "Аня",
+   "gender": "ж",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "в метро/автобусе",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "путешествия",
+    "животные"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W13",
+   "name": "Олег",
+   "gender": "м",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "на перемене/в перерыве",
+   "fatigue": "средне",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "игры и мемы",
+    "путешествия"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W14",
+   "name": "Оля",
+   "gender": "ж",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "в очереди",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "спорт",
+    "игры и мемы"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W15",
+   "name": "Игорь",
+   "gender": "м",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "вечером на диване",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "музыка",
+    "спорт"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W16",
+   "name": "Марина",
+   "gender": "ж",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "в обед",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "еда и быт",
+    "музыка"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W17",
+   "name": "Сергей",
+   "gender": "м",
+   "age": "21 год",
+   "job": "студент",
+   "context": "лёжа перед сном",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "история и наука",
+    "еда и быт"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W18",
+   "name": "Настя",
+   "gender": "ж",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "в метро/автобусе",
+   "fatigue": "средне",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "отношения и психология",
+    "история и наука"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W19",
+   "name": "Рома",
+   "gender": "м",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "на перемене/в перерыве",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "красота и здоровье",
+    "отношения и психология"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W20",
+   "name": "Катя",
+   "gender": "ж",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "в очереди",
+   "fatigue": "средне",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "кино и сериалы",
+    "красота и здоровье"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W21",
+   "name": "Влад",
+   "gender": "м",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "вечером на диване",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "техника и авто",
+    "кино и сериалы"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W22",
+   "name": "Вика",
+   "gender": "ж",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "в обед",
+   "fatigue": "средне",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "деньги и работа",
+    "техника и авто"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W23",
+   "name": "Даня",
+   "gender": "м",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "лёжа перед сном",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "животные",
+    "деньги и работа"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W24",
+   "name": "Лиза",
+   "gender": "ж",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "в метро/автобусе",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "путешествия",
+    "животные"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W25",
+   "name": "Егор",
+   "gender": "м",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "на перемене/в перерыве",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "игры и мемы",
+    "путешествия"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W26",
+   "name": "Юля",
+   "gender": "ж",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "в очереди",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "спорт",
+    "игры и мемы"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W27",
+   "name": "Артём",
+   "gender": "м",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "вечером на диване",
+   "fatigue": "средне",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "музыка",
+    "спорт"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W28",
+   "name": "Света",
+   "gender": "ж",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "в обед",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "еда и быт",
+    "музыка"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W29",
+   "name": "Миша",
+   "gender": "м",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "лёжа перед сном",
+   "fatigue": "средне",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "история и наука",
+    "еда и быт"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W30",
+   "name": "Соня",
+   "gender": "ж",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "в метро/автобусе",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "отношения и психология",
+    "история и наука"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W31",
+   "name": "Кирилл",
+   "gender": "м",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "на перемене/в перерыве",
+   "fatigue": "средне",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "красота и здоровье",
+    "отношения и психология"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W32",
+   "name": "Даша",
+   "gender": "ж",
+   "age": "21 год",
+   "job": "студент",
+   "context": "в очереди",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "кино и сериалы",
+    "красота и здоровье"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W33",
+   "name": "Паша",
+   "gender": "м",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "вечером на диване",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "техника и авто",
+    "кино и сериалы"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W34",
+   "name": "Аня",
+   "gender": "ж",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "в обед",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "деньги и работа",
+    "техника и авто"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W35",
+   "name": "Олег",
+   "gender": "м",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "лёжа перед сном",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "животные",
+    "деньги и работа"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W36",
+   "name": "Оля",
+   "gender": "ж",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "в метро/автобусе",
+   "fatigue": "средне",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "путешествия",
+    "животные"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W37",
+   "name": "Игорь",
+   "gender": "м",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "на перемене/в перерыве",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "игры и мемы",
+    "путешествия"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W38",
+   "name": "Марина",
+   "gender": "ж",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "в очереди",
+   "fatigue": "средне",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "спорт",
+    "игры и мемы"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W39",
+   "name": "Сергей",
+   "gender": "м",
+   "age": "21 год",
+   "job": "студент",
+   "context": "вечером на диване",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "музыка",
+    "спорт"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W40",
+   "name": "Настя",
+   "gender": "ж",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "в обед",
+   "fatigue": "средне",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "еда и быт",
+    "музыка"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W41",
+   "name": "Рома",
+   "gender": "м",
+   "age": "48 лет",
+   "job": "работает, взрослые дети",
+   "context": "лёжа перед сном",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "история и наука",
+    "еда и быт"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W42",
+   "name": "Катя",
+   "gender": "ж",
+   "age": "15 лет",
+   "job": "школьник",
+   "context": "в метро/автобусе",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "отношения и психология",
+    "история и наука"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W43",
+   "name": "Влад",
+   "gender": "м",
+   "age": "23 года",
+   "job": "студент/первая работа",
+   "context": "на перемене/в перерыве",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "красота и здоровье",
+    "отношения и психология"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W44",
+   "name": "Вика",
+   "gender": "ж",
+   "age": "14 лет",
+   "job": "школьник",
+   "context": "в очереди",
+   "fatigue": "бодрый",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "кино и сериалы",
+    "красота и здоровье"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W45",
+   "name": "Даня",
+   "gender": "м",
+   "age": "17 лет",
+   "job": "школьник 11 класса",
+   "context": "вечером на диване",
+   "fatigue": "средне",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "техника и авто",
+    "кино и сериалы"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W46",
+   "name": "Лиза",
+   "gender": "ж",
+   "age": "21 год",
+   "job": "студент",
+   "context": "в обед",
+   "fatigue": "бодрый",
+   "nauchpop": "научпоп иногда попадается",
+   "interests": [
+    "деньги и работа",
+    "техника и авто"
+   ],
+   "sound": "on"
+  },
+  {
+   "id": "W47",
+   "name": "Егор",
+   "gender": "м",
+   "age": "27 лет",
+   "job": "офисный сотрудник",
+   "context": "лёжа перед сном",
+   "fatigue": "средне",
+   "nauchpop": "насмотрен: видел сотни научпоп-шортс, баяны узнаёт сразу",
+   "interests": [
+    "животные",
+    "деньги и работа"
+   ],
+   "sound": "off"
+  },
+  {
+   "id": "W48",
+   "name": "Юля",
+   "gender": "ж",
+   "age": "36 лет",
+   "job": "специалист, есть семья",
+   "context": "в метро/автобусе",
+   "fatigue": "уставший, листает на автомате",
+   "nauchpop": "научпоп почти не смотрит",
+   "interests": [
+    "путешествия",
+    "животные"
+   ],
+   "sound": "on"
+  }
+ ],
+ "results": [
+  {
+   "group": 0,
+   "model": "haiku",
+   "r": {
+    "viewers": [
+     {
+      "viewer_id": "W01",
+      "cards": [
+       {
+        "code": "K445",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Собака и шоколад, ну ладно, секунду глянем."
+       },
+       {
+        "code": "K419",
+        "stop": true,
+        "watch": "half",
+        "seen_before": true,
+        "thought": "Сам так дёргаюсь, но мем уже видел."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо голубое, это же в школе проходили."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы и нервы, это уже видел."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "end",
+        "seen_before": true,
+        "thought": "Кот-злодей, смешно, досмотрю до конца."
+       },
+       {
+        "code": "K464",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Опять тренд, но трек немного цепляет."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Яйцо за 3 секунды, попробую глянуть."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Вратарь позорится, смешно, досмотрю половину."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Пранк в лифте, сейчас будет реакция!"
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Хачапури, не моё, листаю."
+       },
+       {
+        "code": "K400",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Кошки и коробки, опять."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, знаю, листаю дальше."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K429",
+       "K473"
+      ]
+     },
+     {
+      "viewer_id": "W09",
+      "cards": [
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Космос, факты, опять скучно, листаю."
+       },
+       {
+        "code": "K400",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Кошки и коробки, уже видел."
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Одиннадцать дней без сна, интересно, досмотрю."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка себя, это я знаю."
+       },
+       {
+        "code": "K447",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Правило 5 секунд, его уже развенчивали."
+       },
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Собака и шоколад, мимо."
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сто яиц за неделю, безумие, досмотрю."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргание во сне, видел сто раз."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо голубое, скучно."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы в воде, мимо."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "end",
+        "seen_before": true,
+        "thought": "Кот-злодей, классика, но смешно, досмотрю."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Танец с трендом, листаю."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K491",
+       "K403"
+      ]
+     },
+     {
+      "viewer_id": "W17",
+      "cards": [
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Почему небо голубое, знаю, листаю."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы и нервы, это уже было."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Кот специально, ну да, видел."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танец без текста, нечего читать."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Яйцо за 3 секунды, баян."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Нелепый гол, текста мало, но смешно."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пранк в лифте, видел сотни таких."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сыр тянется, хачапури за 5 минут, интересно."
+       },
+       {
+        "code": "K400",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Кошки в коробке, опять."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, баян, листаю."
+       },
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Собака и шоколад, мимо."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргание во сне, сто раз видел."
+       }
+      ],
+      "top3": [
+       "K482",
+       "K473",
+       "K411"
+      ]
+     },
+     {
+      "viewer_id": "W25",
+      "cards": [
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Вратарь промахнулся, смешно, пару секунд."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пранк, сейчас он офигеет, ладно."
+       },
+       {
+        "code": "K400",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Кошки в коробках, устал от этого."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, знаю, листаю дальше."
+       },
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Шоколад и собака, не цепляет."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргание, уже видел, мимо."
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Сто яиц, зачем? Секунду посмотрю."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо голубое, скучно."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы, баян."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": true,
+        "thought": "Кот сталкивает стакан, смешно, немного."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Трек и танец, не моё."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Яйцо, видел, мимо."
+       }
+      ],
+      "top3": [
+       "K473",
+       "K411",
+       "K429"
+      ]
+     },
+     {
+      "viewer_id": "W33",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Танец с трендом, листаю."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Яйцо за 3 секунды, видел."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Вратарь, это законно? Смешно, досмотрю."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "half",
+        "seen_before": true,
+        "thought": "Пранк старый, но досмотрю половину."
+       },
+       {
+        "code": "K400",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Кошки и коробки, мимо."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Лаваш с сыром, есть хочется, посмотрю."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, знаю, листаю."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Космос, факты, скучно."
+       },
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Собака с шоколадом, не цепляет."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргание, видел, мимо."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо голубое, листаю."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы, баян, мимо."
+       }
+      ],
+      "top3": [
+       "K473",
+       "K482",
+       "K429"
+      ]
+     },
+     {
+      "viewer_id": "W41",
+      "cards": [
+       {
+        "code": "K400",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Кошки в коробках, уже видел."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пранк в лифте, баян."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, знаю, листаю."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Хачапури за 5 минут, посмотрю немного."
+       },
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Шоколад и собака, мимо."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргание, сто раз видел."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо голубое, скучно."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы в воде, баян."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Кот опять, ну смешно немного."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танец без текста, мимо."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Яйцо за 3 секунды, опять это."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Вратарь позорится, смешно, досмотрю половину."
+       }
+      ],
+      "top3": [
+       "K482",
+       "K473",
+       "K411"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "group": 1,
+   "model": "sonnet",
+   "r": {
+    "viewers": [
+     {
+      "viewer_id": "W02",
+      "cards": [
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Опять космос, сто раз видела"
+       },
+       {
+        "code": "K453",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Про кошек и коробки знаю, баян"
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Школьник не спал 11 дней, жесть, ладно"
+       },
+       {
+        "code": "K427",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Щекотка, это знаю, ну попробую"
+       },
+       {
+        "code": "K447",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Правило пяти секунд, баян"
+       },
+       {
+        "code": "K401",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Шоколад собакам, все знают"
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сто яиц, интересно что с ним стало"
+       },
+       {
+        "code": "K454",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Вздрагивание при засыпании, видела сто раз"
+       },
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо фиолетовое, скучно, видела"
+       },
+       {
+        "code": "K402",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы после ванны, школьный баян"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот столкнул стакан, ахах классика"
+       },
+       {
+        "code": "K464",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Тренд этот уже надоел"
+       }
+      ],
+      "top3": [
+       "K403",
+       "K411",
+       "K491"
+      ]
+     },
+     {
+      "viewer_id": "W10",
+      "cards": [
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо какое-то, непонятно, дальше"
+       },
+       {
+        "code": "K402",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы, неинтересно"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот сейчас столкнёт, хочу увидеть"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Без звука танец, мимо"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Лайфхак с яйцом, пригодится"
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Ха, вратарь облажался"
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пранк в лифте, глянем"
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Хачапури быстро, сохраню"
+       },
+       {
+        "code": "K453",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Коробки, ну и что"
+       },
+       {
+        "code": "K427",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Щекотка, не хочу"
+       },
+       {
+        "code": "K401",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Шоколад убивает собак, надо знать"
+       },
+       {
+        "code": "K454",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Нудно, дальше"
+       }
+      ],
+      "top3": [
+       "K473",
+       "K420",
+       "K411"
+      ]
+     },
+     {
+      "viewer_id": "W18",
+      "cards": [
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пранк, ну посмотрим реакцию"
+       },
+       {
+        "code": "K453",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "И правда, почему кошки в коробки?"
+       },
+       {
+        "code": "K427",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Не выходит, интересно почему"
+       },
+       {
+        "code": "K401",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Ого, надо запомнить про шоколад"
+       },
+       {
+        "code": "K454",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Всегда так бывает, хочу объяснение"
+       },
+       {
+        "code": "K403",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Яйца сто штук, фу"
+       },
+       {
+        "code": "K428",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Почему фиолетовое? любопытно"
+       },
+       {
+        "code": "K402",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Точно, почему морщатся пальцы"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Милый кот, ха"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танцы не моё"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Лайфхак, гляну быстро"
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мимо"
+       }
+      ],
+      "top3": [
+       "K454",
+       "K453",
+       "K427"
+      ]
+     },
+     {
+      "viewer_id": "W26",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Тренд, пролистываю"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Яйцо трясти, знаю этот баян"
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Ахах, вратарь, это жесть"
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Пранки люблю, смотрим"
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Готовка не сейчас"
+       },
+       {
+        "code": "K453",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Баян про кошек"
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Космос, сто раз слышала"
+       },
+       {
+        "code": "K427",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, знаю"
+       },
+       {
+        "code": "K401",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Про шоколад знаю"
+       },
+       {
+        "code": "K454",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Баян, знаю про вздрагивание"
+       },
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо, видела, пропускаю"
+       },
+       {
+        "code": "K402",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы, баян"
+       }
+      ],
+      "top3": [
+       "K473",
+       "K429",
+       "K420"
+      ]
+     },
+     {
+      "viewer_id": "W34",
+      "cards": [
+       {
+        "code": "K453",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Кошки, не цепляет, дальше"
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Хачапури за 5 минут, можно приготовить"
+       },
+       {
+        "code": "K427",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Не хочу щекотаться"
+       },
+       {
+        "code": "K401",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Собаке опасно, у соседки такая"
+       },
+       {
+        "code": "K454",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Устала, дальше"
+       },
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо, ничего не понятно"
+       },
+       {
+        "code": "K402",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы, фу"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Котик смешной"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танцы без звука, мимо"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Яйцо за 3 секунды, любопытно"
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол не мой"
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, не интересно"
+       }
+      ],
+      "top3": [
+       "K482",
+       "K420",
+       "K401"
+      ]
+     },
+     {
+      "viewer_id": "W42",
+      "cards": [
+       {
+        "code": "K453",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Кошки, скучновато"
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Пранк, хочу увидеть реакцию"
+       },
+       {
+        "code": "K427",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Щас проверю, правда не щекочется"
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Готовка, мне неинтересно"
+       },
+       {
+        "code": "K401",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Жалко собак, ужас"
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Космос, как в школе"
+       },
+       {
+        "code": "K454",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Со мной такое бывает, почему?"
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Школьник 11 дней без сна, жесть"
+       },
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо? странно, дальше"
+       },
+       {
+        "code": "K447",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Врали про пять секунд? хм"
+       },
+       {
+        "code": "K402",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Правда, почему пальцы морщатся"
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "100 яиц, он живой вообще?"
+       }
+      ],
+      "top3": [
+       "K491",
+       "K429",
+       "K454"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "group": 2,
+   "model": "haiku",
+   "r": {
+    "viewers": [
+     {
+      "viewer_id": "W03",
+      "cards": [
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо как небо, скучно, листаю."
+       },
+       {
+        "code": "K455",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы в воде? Кому это надо."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Ха, кот опять что-то натворил."
+       },
+       {
+        "code": "K464",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Трек нормальный, под него можно досмотреть."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Яйца опять, даже не начинаю."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Вратарь лопухнулся, смешно, смотрю."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Ладно, пранк, посмотрю секунду."
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Опять готовка, мимо."
+       },
+       {
+        "code": "K409",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот в коробке, ну мило."
+       },
+       {
+        "code": "K480",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Робот щекочет? Неинтересно, дальше."
+       },
+       {
+        "code": "K436",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Про собак, текст занудный, пролистываю."
+       },
+       {
+        "code": "K410",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сам так дёргаюсь, прям в точку."
+       }
+      ],
+      "top3": [
+       "K473",
+       "K464",
+       "K410"
+      ]
+     },
+     {
+      "viewer_id": "W11",
+      "cards": [
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пранк в лифте, видел тысячу раз."
+       },
+       {
+        "code": "K409",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Кот в коробке, этот баян узнаю."
+       },
+       {
+        "code": "K480",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Робот-щекотун, классика научпопа, мимо."
+       },
+       {
+        "code": "K436",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Собаки и шоколад, полезно, досмотрю."
+       },
+       {
+        "code": "K403",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Яйца за неделю, не моё."
+       },
+       {
+        "code": "K410",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргаешься... баян про мозг, мимо."
+       },
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо не того цвета, опять эта тема."
+       },
+       {
+        "code": "K455",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы в воде, видел уже такое."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот со стаканом, пожалуй, посмотрю."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танец, не зацепил."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Яйцо за 3 секунды, нет."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мимо, не интересно."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K436",
+       "K409"
+      ]
+     },
+     {
+      "viewer_id": "W19",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танец под трек, не моё."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Яйцо, какая-то ерунда."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол не смотрю, листаю."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, это не для меня."
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Хачапури, не сейчас."
+       },
+       {
+        "code": "K409",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот в коробке, мило, секунду постою."
+       },
+       {
+        "code": "K438",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Факты о космосе, можно вникнуть перед работой."
+       },
+       {
+        "code": "K480",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Робот щекочет? Странно, посмотрю секунду."
+       },
+       {
+        "code": "K436",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Собаки и шоколад, полезно, досмотрю."
+       },
+       {
+        "code": "K410",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Знакомо, сам так засыпаю, интересно."
+       },
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо не того цвета, нет."
+       },
+       {
+        "code": "K455",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Нервы и пальцы, про здоровье, зацепило."
+       }
+      ],
+      "top3": [
+       "K410",
+       "K455",
+       "K438"
+      ]
+     },
+     {
+      "viewer_id": "W27",
+      "cards": [
+       {
+        "code": "K409",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Без звука, текст про кота, ладно, секунду."
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Хачапури без звука, скучно."
+       },
+       {
+        "code": "K480",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Про робота, не верю, дальше."
+       },
+       {
+        "code": "K436",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Собака и шоколад, мимо."
+       },
+       {
+        "code": "K410",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Дёргаешься... непонятно, дальше."
+       },
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо не того цвета, ну ладно, мимо."
+       },
+       {
+        "code": "K455",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы, зачем это, листаю."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот специально, смешно, смотрю картинку."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танец без звука, не зацепил."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Яйцо за 3 секунды, неинтересно."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Нелепый гол, футбол, посмотрю картинку."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пранкует друга, посмотрю пару секунд."
+       }
+      ],
+      "top3": [
+       "K473",
+       "K411",
+       "K429"
+      ]
+     },
+     {
+      "viewer_id": "W35",
+      "cards": [
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пранк в лифте, видел сотни таких."
+       },
+       {
+        "code": "K409",
+        "stop": true,
+        "watch": "half",
+        "seen_before": true,
+        "thought": "Кот в коробке, знаю этот приём, но досмотрю."
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Хачапури, не моё, мимо."
+       },
+       {
+        "code": "K480",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Робот щекочет, баян, мимо."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Космос, факты, видел уже, мимо."
+       },
+       {
+        "code": "K436",
+        "stop": true,
+        "watch": "half",
+        "seen_before": true,
+        "thought": "Собаки и шоколад, полезно, досмотрю половину."
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Не спать 11 дней? Ого, секунду посмотрю."
+       },
+       {
+        "code": "K410",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргаешься... баян, мимо."
+       },
+       {
+        "code": "K447",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Правило 5 секунд, опять это, мимо."
+       },
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо не того цвета, баян, мимо."
+       },
+       {
+        "code": "K403",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Съел 100 яиц, фу, мимо."
+       },
+       {
+        "code": "K455",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы в воде, видел, мимо."
+       }
+      ],
+      "top3": [
+       "K409",
+       "K436",
+       "K491"
+      ]
+     },
+     {
+      "viewer_id": "W43",
+      "cards": [
+       {
+        "code": "K436",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Собаки и шоколад, мимо."
+       },
+       {
+        "code": "K410",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Дёргаюсь, знакомо, секунду постою."
+       },
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо, ну ладно, мимо."
+       },
+       {
+        "code": "K455",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Пальцы и нервы, про здоровье, зацепило."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот со стаканом, мило, секунду."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танец, мимо."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Яйцо, не интересно."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мимо."
+       },
+       {
+        "code": "K409",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Кот в коробке, опять, мимо."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, не зашло."
+       },
+       {
+        "code": "K480",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Робот щекочет себя, про психологию, секунду."
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Хачапури, мимо."
+       }
+      ],
+      "top3": [
+       "K455",
+       "K410",
+       "K480"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "group": 3,
+   "model": "sonnet",
+   "r": {
+    "viewers": [
+     {
+      "viewer_id": "W04",
+      "cards": [
+       {
+        "code": "K462",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "О, котик в коробке, а что за разница?"
+       },
+       {
+        "code": "K418",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Правда, почему? Любопытно, но недолго."
+       },
+       {
+        "code": "K489",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Про шоколад всем известно, дальше."
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "100 яиц?! Это же безумие какое-то."
+       },
+       {
+        "code": "K463",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Да, бывает, и что дальше?"
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Непонятно, голубое небо, пролистну."
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Школьная тема, неинтересно."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Ха-ха, коты такие, обожаю."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Опять эти танцы без смысла."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Лайфхак с яйцом, пригодится на кухне."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мне не нужен."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранки уже надоели."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K420",
+       "K403"
+      ]
+     },
+     {
+      "viewer_id": "W12",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Танцы, пролистываю на автомате."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Яйцо чистить, ну посмотрим секунду."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мимо."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, лень смотреть."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сыр тянется, надо запомнить рецепт."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Космос, не моё."
+       },
+       {
+        "code": "K462",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Кошки в коробках, милота какая."
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Научпоп, нет сил."
+       },
+       {
+        "code": "K489",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Собачка, а что с шоколадом?"
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Неинтересно, дальше."
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Ничего не понял, листаю."
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Опять научпоп, мимо."
+       }
+      ],
+      "top3": [
+       "K462",
+       "K482",
+       "K489"
+      ]
+     },
+     {
+      "viewer_id": "W20",
+      "cards": [
+       {
+        "code": "K462",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Про коробки знаю, но кот милый."
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Баян про щекотку, видела сто раз."
+       },
+       {
+        "code": "K489",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Шоколад собакам, баян."
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Вздрагивание при засыпании, знаю."
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Про Марс уже было."
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Морщинистые пальцы, замусолено."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот стакан скинул, смешно."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Танец без текста, мимо."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Вдруг лайфхак, гляну."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол не для меня."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, неинтересно."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Хачапури за 5 минут, надо попробовать."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K482",
+       "K462"
+      ]
+     },
+     {
+      "viewer_id": "W28",
+      "cards": [
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Пранк в лифте, сейчас поржём."
+       },
+       {
+        "code": "K462",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Скучно, про учёных."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Хачапури, выглядит вкусно."
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Школьное что-то, пропускаю."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Космос, фу, как на уроке."
+       },
+       {
+        "code": "K489",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Банальщина, листаю."
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "11 дней без сна, жесть, что будет?"
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Не интересно."
+       },
+       {
+        "code": "K447",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Арбуз упал, любопытно, но ненадолго."
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Непонятно, дальше."
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "100 яиц, он псих какой-то."
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Нудно, мимо."
+       }
+      ],
+      "top3": [
+       "K491",
+       "K429",
+       "K403"
+      ]
+     },
+     {
+      "viewer_id": "W36",
+      "cards": [
+       {
+        "code": "K489",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Собачка, что там с шоколадом?"
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Научпоп, не моё."
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Непонятно, листаю."
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Скучно."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Котик такой хитрый, обожаю!"
+       },
+       {
+        "code": "K464",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Тренд знакомый, пара секунд."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Лайфхак, гляну быстро."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мимо."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, надоело."
+       },
+       {
+        "code": "K462",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Кошки в приюте, как мило!"
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сыр тянется, вкусно."
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Не хочу вникать."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K462",
+       "K489"
+      ]
+     },
+     {
+      "viewer_id": "W44",
+      "cards": [
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот сталкивает стакан, классика, но смешно."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Танец без текста, мимо."
+       },
+       {
+        "code": "K462",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Баян про коробки."
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Про щекотку сто раз было."
+       },
+       {
+        "code": "K489",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Шоколад собакам, баян."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Космос, как всегда одно и то же."
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Знаю, дёргаются при засыпании."
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "11 дней без сна, слышала, но гляну."
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Про Марс знаю."
+       },
+       {
+        "code": "K447",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Правило 5 секунд, было, но арбуз красиво."
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы морщатся, баян."
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "100 яиц, это что-то новенькое."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K403",
+       "K491"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "group": 4,
+   "model": "haiku",
+   "r": {
+    "viewers": [
+     {
+      "viewer_id": "W05",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Танцы под трек, опять это. Мимо."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Яйцо за три секунды, это я уже видел."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол не моё, листаю дальше."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пранки в лифте, сто раз видел."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ленивые хачапури, ладно, досмотрю половину."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Факты о космосе, опять научпоп. Мимо."
+       },
+       {
+        "code": "K400",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Вопрос про коробки, скучно, листаю."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка и мозг, это я знаю."
+       },
+       {
+        "code": "K445",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Собака и шоколад, полезно, секунду посмотрю."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргаешься во сне, опять научпоп. Мимо."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Голубое небо, школьная тема. Мимо."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы в воде, уже слышал. Мимо."
+       }
+      ],
+      "top3": [
+       "K482",
+       "K445",
+       "K420"
+      ]
+     },
+     {
+      "viewer_id": "W13",
+      "cards": [
+       {
+        "code": "K400",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот в коробке, милота, досмотрю половину."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Щекотка, какая-то наука. Мимо."
+       },
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Собака и шоколад, мимо."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Дёргаешься во сне, не интересно."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо голубое, мимо."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы, какая-то чепуха. Мимо."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Ха, кот явно специально, смотрю до конца."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танцы под трек, не моё."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Яйцо в стакане, мимо."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Вратарь пропустил, ржака, секунду."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Пранк в лифте, смешно, досмотрю половину."
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Готовка не моя тема, мимо."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K429",
+       "K400"
+      ]
+     },
+     {
+      "viewer_id": "W21",
+      "cards": [
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "half",
+        "seen_before": true,
+        "thought": "Пранк в лифте, видел, но досмотрю."
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Хачапури, мимо."
+       },
+       {
+        "code": "K400",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Кот и коробка, скукота."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Факты про космос, скучно. Мимо."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Щекотка про мозг, мимо."
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Одиннадцать дней без сна, ну-ка секунду."
+       },
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Шоколад и собака, мимо."
+       },
+       {
+        "code": "K447",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Правило пяти секунд, что там."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Дёргаешься во сне, мимо."
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сто яиц за неделю, интересно, досмотрю."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо голубое, мимо."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы в воде, мимо."
+       }
+      ],
+      "top3": [
+       "K403",
+       "K491",
+       "K429"
+      ]
+     },
+     {
+      "viewer_id": "W29",
+      "cards": [
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Собака и шоколад, опять этот формат."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргаешься во сне, уже видел."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо голубое, знаю. Мимо."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы в воде, мимо."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот со стаканом, ладно, секунду."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танцы, мимо."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Яйцо за три секунды, секунду посмотрю."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Вратарь, не смешно. Мимо."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пранк в лифте, видел. Мимо."
+       },
+       {
+        "code": "K400",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот в коробке, ладно."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Хачапури за пять минут, досмотрю половину."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, мозг, знаю. Мимо."
+       }
+      ],
+      "top3": [
+       "K482",
+       "K411",
+       "K420"
+      ]
+     },
+     {
+      "viewer_id": "W37",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танцы без звука, пустые. Мимо."
+       },
+       {
+        "code": "K400",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот в коробке, ладно, секунду."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Текст про мозг, скучно. Мимо."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Космос, текст скучный. Мимо."
+       },
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Шоколад для собаки, мимо."
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Красные глаза, жуть, смотрю дальше."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Дёргаешься во сне, мимо."
+       },
+       {
+        "code": "K447",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Правило пяти секунд, интересно, секунду."
+       },
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо голубое, мимо."
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сто яиц, ого, досмотрю половину."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы, мимо."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Кот специально, смотрю до конца."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K491",
+       "K403"
+      ]
+     },
+     {
+      "viewer_id": "W45",
+      "cards": [
+       {
+        "code": "K472",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Почему небо голубое, школа. Мимо."
+       },
+       {
+        "code": "K446",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы в воде, мимо."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот специально, смешно, досмотрю половину."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танцы, мимо."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Яйцо, мимо."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Вратарь, ржачно, секунду."
+       },
+       {
+        "code": "K400",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Кот в коробке, мимо."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Пранк в лифте, смешно, досмотрю."
+       },
+       {
+        "code": "K471",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Щекотка, мимо."
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Хачапури, мимо."
+       },
+       {
+        "code": "K445",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Собака и шоколад, мимо."
+       },
+       {
+        "code": "K419",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Дёргаешься во сне, мимо."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K429",
+       "K473"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "group": 5,
+   "model": "sonnet",
+   "r": {
+    "viewers": [
+     {
+      "viewer_id": "W06",
+      "cards": [
+       {
+        "code": "K453",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Про кошек любопытно, у самой кот"
+       },
+       {
+        "code": "K427",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ой, правда не щекочется, попробую"
+       },
+       {
+        "code": "K401",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ничего себе, надо запомнить про шоколад"
+       },
+       {
+        "code": "K454",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Со мной такое бывает, интересно"
+       },
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо? Скучно, дальше"
+       },
+       {
+        "code": "K402",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пальцы после ванны, и правда странно"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ха, мой кот так же делает"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танцы, не моё"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Полезно, на кухне пригодится"
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мимо"
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранки глупые"
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Хачапури! Надо записать рецепт"
+       }
+      ],
+      "top3": [
+       "K482",
+       "K427",
+       "K411"
+      ]
+     },
+     {
+      "viewer_id": "W14",
+      "cards": [
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ахах, вратарь выдал"
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пранк, ну глянем"
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Готовка, неинтересно"
+       },
+       {
+        "code": "K453",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Баян про кошек, видела"
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Опять факты о космосе"
+       },
+       {
+        "code": "K427",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Это сто раз было"
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Красные глаза жуть, что с ним"
+       },
+       {
+        "code": "K401",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Про шоколад и собак знаю"
+       },
+       {
+        "code": "K447",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Правило пяти секунд, баян"
+       },
+       {
+        "code": "K454",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Про вздрагивание видела"
+       },
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Просто небо, мимо"
+       },
+       {
+        "code": "K402",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы в ванной, баян"
+       }
+      ],
+      "top3": [
+       "K473",
+       "K491",
+       "K429"
+      ]
+     },
+     {
+      "viewer_id": "W22",
+      "cards": [
+       {
+        "code": "K401",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Жесть, но у меня нет собаки"
+       },
+       {
+        "code": "K454",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "О, у меня такое бывает"
+       },
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо фиолетовое? Нудно, дальше"
+       },
+       {
+        "code": "K402",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пальцы, ну объясни быстро"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ахах, кот-вредитель"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Тренд, надоел"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Лайфхак, вдруг работает"
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол не мой"
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, неинтересно"
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Быстрый рецепт на обед, ок"
+       },
+       {
+        "code": "K453",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "А почему тогда лезут?"
+       },
+       {
+        "code": "K427",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Пробую щекотать, и правда нет"
+       }
+      ],
+      "top3": [
+       "K420",
+       "K411",
+       "K427"
+      ]
+     },
+     {
+      "viewer_id": "W30",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Без текста, просто танец, дальше"
+       },
+       {
+        "code": "K453",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Котик милый, почему лезут?"
+       },
+       {
+        "code": "K427",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Щас проверю, правда не щекочется"
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Космос, скучно"
+       },
+       {
+        "code": "K401",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Бедная собачка, страшно"
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Что с ним будет? Жуть"
+       },
+       {
+        "code": "K454",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Со мной такое, почему так?"
+       },
+       {
+        "code": "K447",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Арбуз на полу, не цепляет"
+       },
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Просто небо, ну нет"
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "100 яиц, он живой вообще?"
+       },
+       {
+        "code": "K402",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Мои пальцы так же, интересно"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ахах кот специально"
+       }
+      ],
+      "top3": [
+       "K491",
+       "K403",
+       "K427"
+      ]
+     },
+     {
+      "viewer_id": "W38",
+      "cards": [
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Баян про небо, знаю"
+       },
+       {
+        "code": "K402",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы после ванны, баян"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ахах, кот-хулиган"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Опять этот тренд"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Лайфхак, гляну, правда ли"
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Ну и гол, ржу"
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пранк, посмотрим реакцию"
+       },
+       {
+        "code": "K453",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Про кошек и коробки знаю"
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Рецепты не мои"
+       },
+       {
+        "code": "K427",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, видела сто раз"
+       },
+       {
+        "code": "K401",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Шоколад и собаки, баян"
+       },
+       {
+        "code": "K454",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Вздрагивание, баян"
+       }
+      ],
+      "top3": [
+       "K473",
+       "K411",
+       "K429"
+      ]
+     },
+     {
+      "viewer_id": "W46",
+      "cards": [
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Лайфхак с яйцом, прикольно"
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол не интересно"
+       },
+       {
+        "code": "K453",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот в коробке, мило"
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, мимо"
+       },
+       {
+        "code": "K427",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Попробую, и правда не выходит"
+       },
+       {
+        "code": "K401",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Надо знать, вдруг пригодится"
+       },
+       {
+        "code": "K454",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Да, со мной бывает"
+       },
+       {
+        "code": "K428",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо, непонятно, дальше"
+       },
+       {
+        "code": "K402",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Интересно, почему пальцы морщатся"
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сто яиц, зачем он так"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ахах, кот специально"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танцы, пролистываю"
+       }
+      ],
+      "top3": [
+       "K420",
+       "K427",
+       "K411"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "group": 6,
+   "model": "haiku",
+   "r": {
+    "viewers": [
+     {
+      "viewer_id": "W07",
+      "cards": [
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мимо, скролю дальше."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Розыгрыш без звука непонятен, листаю."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Сыр тянется, ладно, секунду гляну."
+       },
+       {
+        "code": "K438",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Факты о космосе, посмотрю пару секунд."
+       },
+       {
+        "code": "K409",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот в коробке, хочу узнать почему."
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Не спать одиннадцать дней, жутковато, досмотрю."
+       },
+       {
+        "code": "K480",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Робот щекочет, странно, но ладно."
+       },
+       {
+        "code": "K447",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Правило пяти секунд, что за враки."
+       },
+       {
+        "code": "K436",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Собака и шоколад, скучно, мимо."
+       },
+       {
+        "code": "K410",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Дёргаюсь тоже, интересно, что там с мозгом."
+       },
+       {
+        "code": "K481",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Небо не того цвета, бред какой-то."
+       },
+       {
+        "code": "K455",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пальцы в воде, странно, пару секунд."
+       }
+      ],
+      "top3": [
+       "K410",
+       "K409",
+       "K491"
+      ]
+     },
+     {
+      "viewer_id": "W15",
+      "cards": [
+       {
+        "code": "K436",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Собака и шоколад, мимо, не моё."
+       },
+       {
+        "code": "K410",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Дёргаюсь, да, секунду послушаю."
+       },
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо, скучно, листаю дальше."
+       },
+       {
+        "code": "K455",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы, мимо, неинтересно совсем."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот толкает стакан, смешно, досмотрю."
+       },
+       {
+        "code": "K464",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Трек зацепил, танец под него, досмотрю."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Яйцо за три секунды, проверю пару секунд."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Вратарь, футбол, это моё, смотрю."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Сейчас он офигеет, жду реакцию."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Лаваш и хачапури, ладно, секунду."
+       },
+       {
+        "code": "K409",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот в коробке, пару секунд посмотрю."
+       },
+       {
+        "code": "K480",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Робот щекочет, скучно, мимо."
+       }
+      ],
+      "top3": [
+       "K429",
+       "K464",
+       "K411"
+      ]
+     },
+     {
+      "viewer_id": "W23",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Трек и танец, видел сто раз, мимо."
+       },
+       {
+        "code": "K409",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Кот в коробке, опять этот баян."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Космос с фактами, баян, мимо."
+       },
+       {
+        "code": "K480",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Робот щекочет, баян, листаю."
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Не спать одиннадцать дней, ну, пару секунд."
+       },
+       {
+        "code": "K436",
+        "stop": true,
+        "watch": "half",
+        "seen_before": true,
+        "thought": "Собаки и шоколад, важно, досмотрю половину."
+       },
+       {
+        "code": "K447",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Арбуз и правило, баян, но секунду."
+       },
+       {
+        "code": "K410",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргаюсь, баян, мимо сразу."
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Съел сто яиц, бред, но досмотрю."
+       },
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо, баян, листаю."
+       },
+       {
+        "code": "K455",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы в воде, баян, мимо."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот со стаканом, смешно, досмотрю."
+       }
+      ],
+      "top3": [
+       "K411",
+       "K436",
+       "K403"
+      ]
+     },
+     {
+      "viewer_id": "W31",
+      "cards": [
+       {
+        "code": "K481",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Небо не того цвета, интересно пару секунд."
+       },
+       {
+        "code": "K455",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Нервы и пальцы, любопытно, досмотрю."
+       },
+       {
+        "code": "K411",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Кот со стаканом, не зацепило, мимо."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танец под трек, скучно, листаю."
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Яйцо за три секунды, посмотрю пару секунд."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Вратарь, футбол, мимо."
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Розыгрыш, не зацепило, листаю."
+       },
+       {
+        "code": "K409",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот в коробке, смешно немного, досмотрю."
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Хачапури, не моё, мимо."
+       },
+       {
+        "code": "K480",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Робот щекочет, странно, чуть подольше."
+       },
+       {
+        "code": "K436",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Шоколад опасен, полезно, пару секунд."
+       },
+       {
+        "code": "K410",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Дёргаюсь, когда засыпаю, досмотрю."
+       }
+      ],
+      "top3": [
+       "K410",
+       "K455",
+       "K409"
+      ]
+     },
+     {
+      "viewer_id": "W39",
+      "cards": [
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Трясёшь яйцо, нет, мимо."
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Вратарь, смешно, пару секунд."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сейчас он офигеет, смотрю реакцию."
+       },
+       {
+        "code": "K409",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Кот в коробке, мимо."
+       },
+       {
+        "code": "K480",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Робот щекочет, мимо."
+       },
+       {
+        "code": "K436",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Собака и шоколад, мимо."
+       },
+       {
+        "code": "K410",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Дёргаюсь тоже, ну ладно, секунду."
+       },
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо, скучно, листаю."
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Съел сто яиц, посмотрю половину."
+       },
+       {
+        "code": "K455",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы в воде, мимо."
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот со стаканом, секунду глянем."
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Трек, устал, листаю дальше."
+       }
+      ],
+      "top3": [
+       "K429",
+       "K403",
+       "K411"
+      ]
+     },
+     {
+      "viewer_id": "W47",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танец без текста, ничего не понятно."
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Яйцо за три секунды, видел уже."
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мимо, не моё."
+       },
+       {
+        "code": "K409",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Кот в коробке, опять баян."
+       },
+       {
+        "code": "K429",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Пранк текстом, пару секунд гляну."
+       },
+       {
+        "code": "K480",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Робот щекочет, баян, мимо."
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Сыр тянется, ладно, секунду."
+       },
+       {
+        "code": "K436",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": true,
+        "thought": "Собаки и шоколад, знаю, пару секунд."
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Космос с фактами, баян, мимо."
+       },
+       {
+        "code": "K410",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Дёргаюсь, баян, листаю."
+       },
+       {
+        "code": "K481",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Небо, баян, мимо."
+       },
+       {
+        "code": "K455",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы, баян, мимо."
+       }
+      ],
+      "top3": [
+       "K436",
+       "K482",
+       "K429"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "group": 7,
+   "model": "sonnet",
+   "r": {
+    "viewers": [
+     {
+      "viewer_id": "W08",
+      "cards": [
+       {
+        "code": "K489",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Баян про шоколад, знаю"
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Вздрагивание при засыпании, сто раз было"
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Закаты на Марсе, затёрто"
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы морщатся, школьная тема"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Ха, кот специально, смешной"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Опять этот тренд"
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Яйцо чистить, уже видела лайфхак"
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Нелепый гол, ну посмотрю секунду"
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Тупой пранк, мимо"
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Сыр тянется, надо запомнить"
+       },
+       {
+        "code": "K462",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Коробки для кошек, баян"
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, это все знают"
+       }
+      ],
+      "top3": [
+       "K411",
+       "K482",
+       "K473"
+      ]
+     },
+     {
+      "viewer_id": "W16",
+      "cards": [
+       {
+        "code": "K462",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Какие-то учёные, скучно"
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Космос, как на уроке"
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Ну и что, дальше"
+       },
+       {
+        "code": "K491",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "11 дней без сна, жесть"
+       },
+       {
+        "code": "K489",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Собачка, шоколад, ну ладно"
+       },
+       {
+        "code": "K447",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Арбуз упал, интересно чуть"
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Не хочу вспоминать, дальше"
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "100 яиц, он вообще нормальный?"
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо, скука"
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы, фу, дальше"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кот милый, хихи"
+       },
+       {
+        "code": "K464",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "О, этот трек, классно танцует"
+       }
+      ],
+      "top3": [
+       "K403",
+       "K491",
+       "K464"
+      ]
+     },
+     {
+      "viewer_id": "W24",
+      "cards": [
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо какое-то, не понятно"
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Фу, пальцы, научпоп"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот, ахах, сейчас скинет"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Без звука танец неинтересен"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Яйцо за 3 секунды? ладно"
+       },
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Вратарь облажался, пара секунд"
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Без звука пранк не зайдёт"
+       },
+       {
+        "code": "K482",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Хачапури, не мой кадр"
+       },
+       {
+        "code": "K462",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Коты в коробках, обожаю"
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Щекотка, неинтересно"
+       },
+       {
+        "code": "K489",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Собака и шоколад, жалко её"
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Научпоп, мимо"
+       }
+      ],
+      "top3": [
+       "K462",
+       "K411",
+       "K489"
+      ]
+     },
+     {
+      "viewer_id": "W32",
+      "cards": [
+       {
+        "code": "K473",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Смешной гол, гляну"
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, устала, дальше"
+       },
+       {
+        "code": "K462",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Коробки, видела тысячу раз"
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Щекотка, баян"
+       },
+       {
+        "code": "K489",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Шоколад собаке, знаю"
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Опять про вздрагивание"
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Марс, затёрто"
+       },
+       {
+        "code": "K403",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "100 яиц, это чё такое"
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Пальцы, ну хватит"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот сталкивает, люблю такое"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Тренд надоел"
+       },
+       {
+        "code": "K420",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": true,
+        "thought": "Яйцо лайфхак, знаю"
+       }
+      ],
+      "top3": [
+       "K411",
+       "K403",
+       "K473"
+      ]
+     },
+     {
+      "viewer_id": "W40",
+      "cards": [
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танец без звука, нет"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Почистить яйцо? любопытно"
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол мне не интересен"
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк без звука, мимо"
+       },
+       {
+        "code": "K462",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Кошки в приюте, мило"
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "end",
+        "seen_before": false,
+        "thought": "Хачапури за 5 минут, сохраню"
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Не интересно, дальше"
+       },
+       {
+        "code": "K438",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Космос, не моё"
+       },
+       {
+        "code": "K489",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Мой бы шоколад съела, ха"
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Не хочу вспоминать"
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо? непонятно, дальше"
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы, ну такое"
+       }
+      ],
+      "top3": [
+       "K482",
+       "K420",
+       "K462"
+      ]
+     },
+     {
+      "viewer_id": "W48",
+      "cards": [
+       {
+        "code": "K462",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Котик в коробке, умиление"
+       },
+       {
+        "code": "K429",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пранк, не хочу"
+       },
+       {
+        "code": "K418",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Не интересно"
+       },
+       {
+        "code": "K482",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Хачапури, надо ужин придумать"
+       },
+       {
+        "code": "K489",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Собачка, надо проверить своего"
+       },
+       {
+        "code": "K463",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Скучно, дальше"
+       },
+       {
+        "code": "K437",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Небо, зачем мне это"
+       },
+       {
+        "code": "K490",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Пальцы, фу, пролистала"
+       },
+       {
+        "code": "K411",
+        "stop": true,
+        "watch": "half",
+        "seen_before": false,
+        "thought": "Кот хитрый, смешно"
+       },
+       {
+        "code": "K464",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Танцы не мои"
+       },
+       {
+        "code": "K420",
+        "stop": true,
+        "watch": "lt5s",
+        "seen_before": false,
+        "thought": "Яйцо за 3 секунды, гляну"
+       },
+       {
+        "code": "K473",
+        "stop": false,
+        "watch": "swipe",
+        "seen_before": false,
+        "thought": "Футбол, мимо"
+       }
+      ],
+      "top3": [
+       "K462",
+       "K411",
+       "K482"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
